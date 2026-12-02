@@ -1,5 +1,246 @@
 ## Commit Log
+### 2026-12-01
+- fix(documents): readMesDocument recovery list allows a null createdAt (Vercel build type error) — *Leonard Mangallon*
+- fix(coach-billing): « En retard » aligned at the right of the coach cell, « Ouvrir le relevé » button, no « Dernière action » column so the table fits — *Leonard Mangallon*
+- fix(coaching): une séance Engram sans e-mail trouve son client parmi ceux du coach (missions d'expert, relations actives), et une séance encore à valider ne part plus vers un client — *Leonard Mangallon*
+- feat(coach-billing): show each session's call length with a link to its page in the review panel, flag billed sessions under 30 min per paid unit — *Leonard Mangallon*
+- feat(coach): « Depuis la dernière séance » sur la fiche client, la date de séance ouvre sa page — *Leonard Mangallon*
+- feat(success-score): clients no longer coached (ended, paused, access cut, unpaid) leave the follow-up counters and the coach home list — *Leonard Mangallon*
+- fix(documents): saving a document version now checks the caller may write to that document (EOS-755) — *Leonard Mangallon*
+- fix(documents): Alfred links clients to /mes-documents and gives times in Paris time; editor saves bump the Mes Documents row (EOS-755) — *Leonard Mangallon*
+- feat(coach-billing): one statements table, four steps (Confirmé, Facture, Vérifié, Payé), mark paid per statement instead of payment batches, settings behind Réglages, coach avatars — *Leonard Mangallon*
+- docs(coach-billing): v2 in prod since 01/12/2026, DDL applied on prod only — *Leonard Mangallon*
+- feat(coach-billing): confirm-then-upload flow without AI reading, statement steps, link-based missing-session claims, no sidebar entry — *Leonard Mangallon*
+- feat(coach-billing): v2 statements, coach space and finance cockpit, with AI invoice reading and matching — *Leonard Mangallon*
+### 2026-11-30
+- feat(finances): replay de l'atelier Finance de Jordan en tête du guide, à 5:39 — *Leonard Mangallon*
+- feat(coach-home): les immersions ouvertes à l'inscription et où en sont mes clients (#609) — *Quentin H*
+- feat(coach-home): les immersions ouvertes à l'inscription et où en sont mes clients — *Quentin H*
+- docs(finances): existing statements copied to R2 (3 005 of 3 044), Blob copies not deleted yet — *Leonard Mangallon*
+- fix(finances): Étienne no longer asks clients to confirm transactions, a status the Transactions screen never shows — *Leonard Mangallon*
+- fix(social): acceptStrategyProposal passes its pre-resolved profileId instead of resolving under the transaction — *Leonard Mangallon*
+- docs(finances): R2 statement storage in prod since 30/11/2026, existing files not migrated yet — *Leonard Mangallon*
+- docs(finances): staging and prod R2 buckets set up, how to run scripts against them — *Leonard Mangallon*
+- docs(finances): R2 statement DDL applied on staging and prod (27/11/2026) — *Leonard Mangallon*
+- fix(finances): review follow-ups on the R2 statement storage — *Leonard Mangallon*
+- feat(finances): bank statements in a private R2 bucket instead of public Vercel Blob — *Leonard Mangallon*
+- feat(ariane): read LinkedIn profiles, company pages and posts through RapidAPI, with a credit floor that keeps /social's share — *Leonard Mangallon*
+- chore(veille): switch off every paid path of the competitive watch while the pillar is not open to clients — *Leonard Mangallon*
+- fix(hubspot): a renewal that starts before the previous programme ends gets its programme, a real duplicate is reported as skipped with its reason — *Leonard Mangallon*
+- fix(chat): a locked agent explains why and links to unlock it instead of a raw JSON toast and a dead conversation URL (EOS-754) — *Leonard Mangallon*
+### 2026-11-27
+- docs(finances): staging and prod R2 buckets set up, how to run scripts against them — *Leonard Mangallon*
+- docs(finances): R2 statement DDL applied on staging and prod (27/11/2026) — *Leonard Mangallon*
+- fix(finances): review follow-ups on the R2 statement storage — *Leonard Mangallon*
+- feat(finances): bank statements in a private R2 bucket instead of public Vercel Blob — *Leonard Mangallon*
+- fix(finance): read BNI statements in the right sense, a « 0 » in the empty column and the « † » thousands separator no longer flip rows (EOS-751) — *Leonard Mangallon*
+- feat(replays): the session page's player on every replay, time bar where a reading exists, live transcript beside the video — *Leonard Mangallon*
+- fix(landing): every custom form field gets a unique id, fields written without one no longer overwrite each other (EOS-752) — *Leonard Mangallon*
+### 2026-11-26
+- perf(proactivity): gpt-5-mini drafts and Jev fallbacks reason at low effort instead of medium — *Leonard Mangallon*
+- feat(replays): admit sessions attributed by calendar invitation, drop the admin switch — *Leonard Mangallon*
+- feat(finance): franc CFA (XOF/XAF) au profil financier, tous les écrans de Finances dans la devise du client, solde initial en bigint (EOS-749) — *Leonard Mangallon*
+- fix(finance): squelette no longer removes a model sub-line the client renamed when a category lands on its line (EOS-750) — *Leonard Mangallon*
+- feat(finance): franc CFA (XOF/XAF) au profil financier, tous les écrans de Finances dans la devise du client, solde initial en bigint (EOS-749) — *Leonard Mangallon*
+- feat(success-score): the coach sets a regularization date, deadline and reminders follow it (EOS-706) (#608) — *Quentin H*
+- fix(coachings): export « Mes sessions + experts » mixes experts by date, column « Forfait client » — *Leonard Mangallon*
+- feat(success-score): the coach sets a regularization date, deadline and reminders follow it (EOS-706) — *Quentin H*
+- fix(ai): agents no longer invent a way to connect the platform to Claude or ChatGPT (no client MCP exists) — *Leonard Mangallon*
+- feat(success-score): never block the client — deadline on the home page, « Je ne sais pas », coach help, reminders and a clearer coach follow-up (EOS-706) (#607) — *Quentin H*
+- fix(success-score): counts follow the current selection on /success-score — *Quentin H*
+- fix(demo-users): book Maison Tribeque's event payment so Arthur's demo-user check and seed run again — *Leonard Mangallon*
+- feat(success-score): a simpler « Portefeuille clients » card — *Quentin H*
+- feat(success-score): coach home card and a clearer /success-score built on the follow-up status (EOS-706) — *Quentin H*
+- feat(success-score): never block the client — deadline on the home page, « Je ne sais pas », coach help and reminders (EOS-706) — *Quentin H*
+- fix(avatar): run Noah and the Offre on Claude Haiku 5.5, Gemini wrote saves as Python and saved nothing (EOS-745) — *Leonard Mangallon*
+- fix(okr): the assistant can create key results with decimal values again, and an objective is saved with its key results or not at all (EOS-746) — *Leonard Mangallon*
+### 2026-11-25
+- chore: merge main — *Leonard Mangallon*
+- chore: 42Lab's brand and the video and sound skills live in the team's toolbox, keep what is la-plateforme's — *Leonard Mangallon*
+- feat(pause): admins and sales can pause a client from today or a past date, with a required internal reason and a Client / Équipe tag in the pauses list — *Leonard Mangallon*
+- perf(coach): load the renewals list with the page, cheaper Trainees veil, right-sized Coachings thumbnails — *Leonard Mangallon*
+- chore: merge the Tiptap 3.35 upgrade — *Leonard Mangallon*
+- chore: merge the zod 4 upgrade — *Leonard Mangallon*
+- chore: merge the late approvals fix — *Leonard Mangallon*
+- chore: merge the AI SDK 7 and Composio upgrades — *Leonard Mangallon*
+- chore: merge main — *Leonard Mangallon*
+- fix(documents): téléchargements enregistrés sous le vrai nom du document, sans nouvel onglet — *Leonard Mangallon*
+- chore: merge the AI SDK 7 branch — *Leonard Mangallon*
+- chore: merge the AI SDK 7 branch — *Leonard Mangallon*
+- fix(ai): run what was written in a stream closed without an end, and date calls at the model — *Leonard Mangallon*
+- fix(editors): keep today's Backspace below a sub-list, and clear armed formatting too — *Leonard Mangallon*
+- chore: merge main — *Leonard Mangallon*
+- chore: merge the AI SDK 7 branch — *Leonard Mangallon*
+- chore: merge the AI SDK 7 branch — *Leonard Mangallon*
+- fix(ai): run the tool calls of a step as the model writes them, as SDK 6 did — *Leonard Mangallon*
+- fix(composio): keep the texts of failed calls out of the SDK's analytics — *Leonard Mangallon*
+- fix(chat): retry an empty reply with the client and the agent of its message — *Leonard Mangallon*
+- chore: merge main — *Leonard Mangallon*
+- chore: merge main — *Leonard Mangallon*
+- chore: merge main — *Leonard Mangallon*
+- chore: merge main — *Leonard Mangallon*
+- chore: merge main — *Leonard Mangallon*
+- chore(editors): upgrade Tiptap to 3.35 with today's editing behaviour — *Leonard Mangallon*
+- perf(composio): ask by name for the tools the app keeps — *Leonard Mangallon*
+- fix(auth): keep an expired session cache from rebuilding the page during an action — *Leonard Mangallon*
+- fix(chat): run a tool approved after the reply ended — *Leonard Mangallon*
+- feat(capacity): show each coach's assigned clients who have not started yet (« +1 à venir ») — *Leonard Mangallon*
+- feat(clients-disparus): infobulles sur les boutons de la relance, « Ouvrir la relance » annonce le Mail 1 automatique — *Leonard Mangallon*
+- fix(composio): show models the schemas they have always read — *Leonard Mangallon*
+- fix(okr): never freeze the page more than 200 ms when opening an objective — *Leonard Mangallon*
+- fix(proximité): le fond de carte s'affiche à nouveau, MapLibre 6 reçoit l'URL de son worker — *Leonard Mangallon*
+- fix(finance): import queue 15 files and 10 categorisations in parallel, with a per-client share — *Leonard Mangallon*
+- fix(clients-disparus): l'aide « Comment ça marche ? » dit vrai sur le Mail 1, l'appel, le rendez-vous et la clôture — *Leonard Mangallon*
+- fix(matching): BUILDER clients go to their referent only while there is room — *Leonard Mangallon*
+- docs(ai): name the SDK version the converter stands in for — *Leonard Mangallon*
+- fix(success-score): keep the range message for a number that is far too long — *Leonard Mangallon*
+- fix(demo-users): keep the help text of the lessons field — *Leonard Mangallon*
+- fix(mcp): publish the tool schemas clients had under zod 3 — *Leonard Mangallon*
+- fix(ai): send models the JSON Schema they had under zod 3 — *Leonard Mangallon*
+- fix(zod): read partners' date-times as before — *Leonard Mangallon*
+- fix(zod): check the shape of an id where a real or copied one may not follow RFC 9562 — *Leonard Mangallon*
+- fix(zod): keep the defaults and optional keys zod 4 reads differently — *Leonard Mangallon*
+- fix(zod): keep every French message where it was — *Leonard Mangallon*
+- fix(forms): keep « Ce champ est obligatoire » for an empty field — *Leonard Mangallon*
+- refactor(zod): follow the types zod 4 renamed — *Leonard Mangallon*
+- test(composio): run the real SDK in front of a scripted API — *Leonard Mangallon*
+- chore(composio): upgrade @composio/core to 0.31 and @composio/vercel to 0.13 — *Leonard Mangallon*
+- refactor(zod): read issues instead of errors, give every record its key type, import from 'zod' only — *Leonard Mangallon*
+- chore(deps): upgrade zod to 4.6.7 — *Leonard Mangallon*
+- feat(finance): a discreet « Nouveau » pill on the Outils tab — *Leonard Mangallon*
+- fix(faq): drop Skool, Circle, Cal.com, Sabrina and Angèle from the routing card — *Leonard Mangallon*
+- fix(faq): Marie-Hélène and Nassim replace Abdel on the routing card — *Leonard Mangallon*
+### 2026-11-24
+- fix(ai): refuse OpenAI reasoning summaries — *Leonard Mangallon*
+- fix(ai): keep charging replies that were cut short — *Leonard Mangallon*
+- fix(chat): let a reply finish when the person leaves the page — *Leonard Mangallon*
+- chore(ai): upgrade to AI SDK 7 — *Leonard Mangallon*
+- fix(faq): no FAQ reply under a 42Lab post in the coach channel — *Leonard Mangallon*
+- feat(clients-disparus): un impayé en cours met la relance en attente — *Leonard Mangallon*
+- feat(clients-disparus): les quatre mails dans la version finale de Claire — *Leonard Mangallon*
+- feat(finance): bring staging into main, « Outils » open to every client — *Leonard Mangallon*
+- feat(finance): « exercice en cours » on the Outils card too — *Leonard Mangallon*
+- fix(finance): break the import title after « exercice en cours » — *Leonard Mangallon*
+- feat(finance): ask for the statements of the « exercice en cours » — *Leonard Mangallon*
+- fix(finance): break the import title after « exercice en cours » — *Leonard Mangallon*
+- feat(finance): ask for the statements of the « exercice en cours » — *Leonard Mangallon*
+- test(renewals): expect the shared client search in the renewals query — *Leonard Mangallon*
+- fix(coach): take the Slack icon from the local drawings — *Leonard Mangallon*
+- chore: merge main — *Leonard Mangallon*
+- feat(coach): grey out blocked clients in the SCALE widget and tag unpaid ones in /renewals — *Leonard Mangallon*
+- fix(contracts): drop the saved PDF when a deal's OneFlow number changes — *Leonard Mangallon*
+- feat(coach): accueil coach avec semaine, clients à suivre, annonces et nouveautés — *Leonard Mangallon*
+- feat(finance): Étienne lit et modifie les Outils avec l'accord du client, et connaît les écrans de Finances — *Leonard Mangallon*
+- fix(finance): read every xlsx number format whole and keep PDF dates out of opening balances — *Leonard Mangallon*
+- feat(finance): squelette figé, les outils montrent ses lignes ; Défiger garde les montants, « Sans modèle » vide tout — *Leonard Mangallon*
+- fix(inngest): previews register only the Finances import, never the crons — *Leonard Mangallon*
+### 2026-11-23
+- chore(deps): ProseMirror view 1.42.9 and model 1.25.13, pinned — *Leonard Mangallon*
+- chore(deps): keep the dropped brand icons as local drawings and the progress dot static — *Leonard Mangallon*
+- chore(deps): vendor the xlsx tarball so installs never need SheetJS's CDN — *Leonard Mangallon*
+- fix(finance): read 1,234.56 as 1234.56 in xlsx and HTML .xls statements — *Leonard Mangallon*
+- chore(deps): react-grid-layout 1.5.4, same code without the stray file 1.5.3 ships — *Leonard Mangallon*
+- chore(deps): Tailwind 4.3.5 — *Leonard Mangallon*
+- chore(deps): ably 2.24 and firecrawl-js 4.51 with the patched axios, held below the versions that break — *Leonard Mangallon*
+- chore(deps): react-icons 5.7 and react-hook-form 7.92 — *Leonard Mangallon*
+- chore(deps): refresh indirect dependencies and the MCP SDK without moving direct ones — *Leonard Mangallon*
+- chore(deps): xlsx 0.20.3 from SheetJS instead of npm's 0.18.5 — *Leonard Mangallon*
+- chore(deps): drop 34 unused packages, the unloaded Tailwind config and 9 broken scripts — *Leonard Mangallon*
+- chore(cleanup): delete 193 files nothing imports, and five stale root files — *Leonard Mangallon*
+- feat(finance): onglet « Outils » : squelette obligatoire, puis budget, reporting, réalisé, croisements, rentabilité et projections en cartes — *Leonard Mangallon*
+- fix(dev): le hook de setup vise le cwd du worktree, pas CLAUDE_PROJECT_DIR (#606) — *Quentin H*
+- fix(dev): le hook de setup vise le cwd du worktree, pas CLAUDE_PROJECT_DIR — *Quentin H*
+- feat(expert): avertir l'expert quand le client de la mission est en impayé (#605) — *Quentin H*
+- feat(expert): avertir l'expert quand le client de la mission est en impayé — *Quentin H*
+- feat(dev): setup automatique d'un nouveau worktree (.env, pnpm install, launch.json) (#604) — *Quentin H*
+- feat(dev): setup automatique d'un nouveau worktree (.env, pnpm install, launch.json) — *Quentin H*
+- feat(dev): setup automatique d'un nouveau worktree (.env, pnpm install, launch.json) — *Quentin H*
+- chore(dev): un port par worktree, launch.json hors du suivi git (#603) — *Quentin H*
+- chore(dev): un port par worktree, launch.json hors du suivi git — *Quentin H*
+- feat(coachings): keep the export in CSV, experts in the same file — *Leonard Mangallon*
+- feat(coachings): export « Mes sessions + experts » in Excel for billing — *Leonard Mangallon*
+- feat(coach): « Envoyer au client » depuis la note de séance — *Leonard Mangallon*
+- fix(coach-message): un brouillon retouché garde ses lignes vides — *Leonard Mangallon*
+- feat(messages): la recherche trouve d'abord mes clients, mes groupes, leurs entreprises — *Leonard Mangallon*
+- feat(coach): « Message » permanent sur Coachings et sur la page d'une séance — *Leonard Mangallon*
+- docs(demo-users): dater l’exercice comptable de Clémence Vasseur — *Leonard Mangallon*
+- Présélectionner Essentiel dans la billetterie SCALE (#601) — *Quentin H*
+- Présélectionner Essentiel dans la billetterie SCALE — *Quentin H*
+- Mettre en évidence les catégories SCALE complètes (#600) — *Quentin H*
+- Mettre en évidence les catégories SCALE complètes — *Quentin H*
+- Restaurer la page SCALE et ajouter le 3x au checkout existant (#599) — *Quentin H*
+- Restaurer la page SCALE et ajouter le 3x au checkout existant — *Quentin H*
+- Ouvrir la billetterie SCALE 2027 et proposer trois échéances (#598) — *Quentin H*
+- Ouvrir la billetterie SCALE 2027 et proposer trois échéances — *Quentin H*
+- Mettre en avant les licences collaborateurs sur l’accueil client (#597) — *Quentin H*
+- feat(dashboard): mettre en avant les licences collaborateurs — *Quentin H*
+- fix(events): protéger les liens des sessions de groupe (#596) — *Quentin H*
+- fix(events): protect group session links behind the platform — *Quentin H*
+- feat(admin): exporter les dossiers clôturés en Excel et CSV (#595) — *Quentin H*
+- feat(admin): exporter les dossiers clôturés en Excel et CSV — *Quentin H*
+- fix(admin): ouvrir Douglas à Sabrina Dahel (#594) — *Quentin H*
+- fix(admin): ouvrir Douglas à Sabrina Dahel — *Quentin H*
+- fix(admin): ouvrir Douglas directement et étendre les accès (#593) — *Quentin H*
+- fix(admin): ouvrir Douglas directement et étendre les accès — *Quentin H*
+### 2026-11-20
+- fix(admin): Projet Douglas access row lists the three accounts, no note — *Leonard Mangallon*
+- fix(admin): Projet Douglas access note says only these accounts, no other admin — *Leonard Mangallon*
+- feat(admin): Projet Douglas red « D » seal, pitch lines and access list in a drawer — *Leonard Mangallon*
+- feat(admin): Projet Douglas pitch lines, « Premier message (sans intro) » and « client » — *Leonard Mangallon*
+- feat(admin): Projet Douglas pitch lines under the masthead, « grâce à » the client — *Leonard Mangallon*
+- feat(admin): Projet Douglas nodes open the public register — *Leonard Mangallon*
+- feat(admin): Projet Douglas moves to /admin/douglas, open to Alec Henry — *Leonard Mangallon*
+- feat(admin): Projet Douglas, client portraits and the « Demander l'intro » modal — *Leonard Mangallon*
+- feat(admin): Projet Douglas, signature on the title's line and tooltips on the counts — *Leonard Mangallon*
+- feat(admin): « Projet Douglas », a Scaling sales tool, signed under its title — *Leonard Mangallon*
+- feat(admin): Passerelles owner cards, one per exchange on two lanes — *Leonard Mangallon*
+- feat(admin): rename the atlas « Passerelles », signed « une initiative 42 DATA » — *Leonard Mangallon*
+- docs(admin): Atlas des liens DDL and first import played on prod — *Leonard Mangallon*
+- feat(admin): Atlas des liens target view, one card per owner with a left-to-right path — *Leonard Mangallon*
+- feat(admin): one sentence of the client's activity in the atlas header — *Leonard Mangallon*
+- fix(admin): Atlas des liens target header, priority as points, lone-owner tree — *Leonard Mangallon*
+- feat(admin): Atlas des liens at /admin/reseau, two accounts only — *Leonard Mangallon*
+- fix(expert): limit the Rattacher client search to the expert's own clients or an exact name/email — *Leonard Mangallon*
+- fix(expert): match bookings by email or full name only, drop domain matching — *Leonard Mangallon*
+- copy(expert): reword the expert-link prompt and explain Rattacher in a tooltip — *Leonard Mangallon*
+- docs(finance): Jordan's feedback is on main, DDL played on prod — *Leonard Mangallon*
+- fix(finance): the five should-fix findings of the impact review — *Leonard Mangallon*
+- chore: keep this worktree's launch.json out of the branch — *Leonard Mangallon*
+- docs(finance): state of Jordan's feedback branch, DDL to play before any push — *Leonard Mangallon*
+- feat(finance): a split part can go the other way (Stripe payout = sales − commissions) — *Leonard Mangallon*
+- feat(finance): « Ventiler une ligne », split a bank line into parts — *Leonard Mangallon*
+- fix(finance): Budget cells update the totals at once, each tab keeps its own editor — *Leonard Mangallon*
+- feat(finance): estimate on the squelette, Budget, Réalisé, Réalisé vs budget — *Leonard Mangallon*
+- feat(finance): default categories become suggestions (rename, turn off) — *Leonard Mangallon*
+- feat(finance): « Définition de mon squelette », categories placed by drag and drop — *Leonard Mangallon*
+- fix(finance): merging categories keeps their Rentabilité placement — *Leonard Mangallon*
+- perf(photos): shrink profile photos to 512 px before upload, plus a backfill script for the stock — *Leonard Mangallon*
+- feat(expert): show calendar bookings without a mission and the client's coach in Reçues — *Leonard Mangallon*
+- perf(client-fiche): drop GPU blurs on the coach fiche rows and glow circles — *Leonard Mangallon*
+- feat(replays): filter « Toutes les séances » by client sector and search by client — *Leonard Mangallon*
+- feat(scale): explain each column of the coach SCALE widget in a tooltip — *Leonard Mangallon*
+- fix(scale): remove the Élite commission line from the coach SCALE widget — *Leonard Mangallon*
+- fix(scale): let a manual seat grant be confirmed on a fiche whose contract was revoked — *Leonard Mangallon*
+- feat(coach-home): link the ideas note to the Slack thread — *Leonard Mangallon*
+- copy(coach-home): signature is just « Léonard et Quentin », regular weight, no « 42Lab » — *Leonard Mangallon*
+- style(coach-home): 42Lab note under the SCALE widget, streamed with it — *Leonard Mangallon*
+- copy(scale): « Voir l'autre » instead of « Voir les 1 autres » in the coach widget — *Leonard Mangallon*
+- copy(coach-home): shorter 42Lab note, drop « on construit à partir de ce que vous nous dites » — *Leonard Mangallon*
+- style(coach-home): Léonard's and Quentin's photos in the 42Lab note signature — *Leonard Mangallon*
+- style(coach-home): 42Lab note without logo, arrives like a chat message — *Leonard Mangallon*
+- style(coach-home): 42Lab note signed bottom right with the 42 mark, and animated — *Leonard Mangallon*
+- style(coach-home): the 42Lab note becomes a chat bubble, signed Léonard et Quentin — *Leonard Mangallon*
+- feat(coach-home): note from Léonard and Quentin (42Lab) asking coaches what this page should show — *Leonard Mangallon*
+- style(scale): coach SCALE widget in four short columns, the rest on demand — *Leonard Mangallon*
+- style(scale): compact coach SCALE widget, two-line header — *Leonard Mangallon*
+- feat(scale): natural coach texts, AURA review draft in the messagerie, client photos — *Leonard Mangallon*
+- refactor(scale): coach SCALE texts open in the messagerie or the email app, no tracking — *Leonard Mangallon*
+- feat(scale): coaches push SCALE offers from their home page, and the sales are attributed — *Leonard Mangallon*
+- style(scale): coach home widget gets the SCALE band, progress bar and client avatars — *Leonard Mangallon*
+- feat(scale): coach home widget, which of my clients validated their SCALE 2027 seat — *Leonard Mangallon*
 ### 2026-11-19
+- docs: index docs/ by domain, archive dated one-offs, reconcile plan docs with their current state — *Leonard Mangallon*
+- chore(attribution-email): remove the temporary control copy — *Leonard Mangallon*
 - feat(42lab-design-system): the design system as a skill, with a kit for PDF documents — *Leonard Mangallon*
 - docs: slim CLAUDE.md to pointers and traps, move feature detail into docs/ — *Leonard Mangallon*
 - fix(demo-users): keep demo fiches out of the crons and the dashboards — *Leonard Mangallon*
