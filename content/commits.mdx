@@ -1,4 +1,53 @@
 ## Commit Log
+### 2026-12-07
+- fix(messages): la rangée d'actions reste visible quand le menu ⋯ ou les réactions sont ouverts — *Leonard Mangallon*
+- chore: merge main into staging, avec la phase 0 du MCP client (éteinte hors staging) — *Leonard Mangallon*
+- feat(mcp): MCP client, phase 0 (éteint par défaut) : un assistant se connecte par OAuth, lit le compte et suit les tâches — *Leonard Mangallon*
+- fix(facturation): « Demi-séance » et « payée moitié » ne se montrent pas à un coach tant que son espace facturation est coupé (admin : toujours) — *Leonard Mangallon*
+- feat(facturation): « Demi-séance (2 × 30 min) » dans le menu du type, sur la fiche et dans « Ma facturation » — *Leonard Mangallon*
+- fix(facturation): le double va au coach du client le jour de la séance, et la finance voit les doublons du même jour — *Leonard Mangallon*
+- feat(facturation): le type de la séance s'ouvre d'un clic (« Standard ⌄ ») au lieu d'un bouton « Changer le type » par ligne — *Leonard Mangallon*
+- docs(facturation): Aurore Figuière au forfait (3 500 €) sur la prod — *Leonard Mangallon*
+- docs(facturation): rendez-vous sans séance, séances d'un coach au forfait, Brian au forfait — *Leonard Mangallon*
+- fix(facturation): au forfait, le choix du type dit que le relevé ne bouge pas (sans montants) et toutes ses séances restent « incluses », absences comprises — *Leonard Mangallon*
+- feat(facturation): rendez-vous de l'agenda sans séance listés sur le relevé avec « Ajouter la séance », ajout d'une séance depuis Ma facturation, et séances d'un coach au forfait listées à 0 € (type modifiable, historique) — *Leonard Mangallon*
+- feat(facturation): choix du type de séance plus compact, avec ce que le changement fait au relevé et au forfait — *Leonard Mangallon*
+- feat(facturation): une absence n'est payée que décomptée (95 € jusqu'au 30/11, 45 € ensuite) ; le coach voit et corrige le type de ses séances, chaque changement est noté — *Leonard Mangallon*
+- Ménage du repo et montées de version (SDK IA 7, zod 4, Tiptap 3.35, Composio 0.31) (#602) — *lmangall-42lab*
+- Merge remote-tracking branch 'origin/main' into claude/repo-cleanup-deps-a60c1f — *Leonard Mangallon*
+- feat(api): statut d'impayé des clients dans l'API d'activation — bloc `billing` sur /deals et route /billing?email= (#629) — *Quentin H*
+- feat(api): statut d'impayé des clients dans l'API d'activation — bloc `billing` sur /deals et route /billing?email= — *Quentin H*
+- fix(ai): say that a reply came back empty where no fallback model replays it — *Leonard Mangallon*
+- fix(ai): run no tool once the turn is stopped, the first call of a step included — *Leonard Mangallon*
+- fix(editors): keep a link saved earlier without https:// — *Leonard Mangallon*
+- fix(proactivity): l'effort de raisonnement d'Alfred passe par openaiReasoning (AI SDK 7) — *Leonard Mangallon*
+- chore: merge main — *Leonard Mangallon*
+- feat(coachings): « Ajouter un coaching manquant » importe la vidéo par son lien (Engram, Fathom), client de la fiche déjà choisi — *Leonard Mangallon*
+- feat(messages): « Marquer comme non lu » à partir d'un message reçu, et un seul menu ⋯ au toucher — *Leonard Mangallon*
+### 2026-12-04
+- feat(sales-calls): fiches proposées et « Attribuer » dans la carte « Client non identifié », en verre — *Leonard Mangallon*
+- fix(réservation): coach sans le lien de la durée, le mail et la réservation partent comme avant, sans phrase en plus ni tag du coach — *Leonard Mangallon*
+- feat(sales-calls): « Attribuer » sur la page d'un call rattaché à aucune fiche — *Leonard Mangallon*
+- docs(réservation): modèles du mail de bienvenue pas modifiés, les coachs renseignent leurs liens directs — *Leonard Mangallon*
+- feat(emails-attribution): la règle du lien d'agenda expliquée en tête de page, et l'onglet Coachs compte ceux à qui il manque un des trois liens — *Leonard Mangallon*
+- feat(réservation): plus de blocage sans lien d'1 h 30 ou de 30 min, le lien d'1 h part avec la vraie durée écrite et le coach est prévenu en fil — *Leonard Mangallon*
+- feat(réservation): le bon lien au bon client (check-up 1 h 30, séance 1 h, ongoing 30 min), le mail de bienvenue dit la durée et que le lien ouvre la bonne séance, et le lien expert choisi — *Leonard Mangallon*
+- feat(sales-calls): « Non rattachés » devient un onglet de /sales-calls — *Leonard Mangallon*
+- feat(sales-calls): calls Engram « À confirmer » (nom, invitation) et « Calls non rattachés » avec attribution à une fiche — *Leonard Mangallon*
+- fix(social): the goal watchdog no longer drafts (the Monday run is the only scheduled drafter) and an ended 30-day goal rolls over with the same objective (EOS-761) — *Leonard Mangallon*
+- fix(social): the Monday run skips any profile the CMO may not write for, and an empty email intro no longer drops the Édition (EOS-761) — *Leonard Mangallon*
+- fix(social): a paused profile is skipped on Monday instead of failing its run (EOS-761) — *Leonard Mangallon*
+- fix(social): the Monday run fans out one run per profile (EOS-761) — *Leonard Mangallon*
+- feat(lia): Carnet de /admin/lia repensé — à valider, à revoir, ce que Lia sait (#628) — *Quentin H*
+- Merge remote-tracking branch 'origin/main' into ccode-/lia-academy-progress — *Quentin H*
+- feat(lia): Carnet de /admin/lia repensé — à valider, à revoir, ce que Lia sait, apprendre une note — *Quentin H*
+- feat(lia): progression Académie d'une fiche (clients/academy-progress) + onglet « Conversations » de /admin/lia (#626) — *Quentin H*
+- feat(lia): onglet « Conversations » de /admin/lia — qui parle à Lia, en message privé ou dans un fil, lu dans Slack — *Quentin H*
+- fix(auth): une impersonation n'horodate plus la « dernière connexion » du client (#627) — *Quentin H*
+- docs(auth): correction des horodatages jouée sur la prod le 04/12/2026 (97 comptes) — *Quentin H*
+- feat(auth): script de correction des horodatages de connexion posés par une impersonation — *Quentin H*
+- fix(auth): une impersonation n'horodate plus la « dernière connexion » du client — *Quentin H*
+- feat(lia): progression Académie d'une fiche — peut-il cocher, ce qu'il a coché, sa dernière connexion à lui — *Quentin H*
 ### 2026-12-03
 - feat(avis-clients): avis en entier, en infobulle sur desktop et déplié sur mobile (#625) — *Quentin H*
 - fix(coaching): BUILDER mensuel affiché n/4 et non 0/1 (total = nombre de cycles, pas total_sessions HubSpot) dans Suivi client et Mes Coachés — *Leonard Mangallon*
