@@ -1,4 +1,16 @@
 ## Commit Log
+### 2026-12-08
+- chore: merge le correctif d'audit du MCP client dans staging (une ligne par connexion, nom de la ressource) — *Leonard Mangallon*
+- fix(mcp): une seule ligne d'audit par connexion sous impersonation, la ressource OAuth suit le nom du code, et le plan note la première connexion réussie sur staging — *Leonard Mangallon*
+- chore: merge la connexion d'un assistant sous impersonation (hors production) dans staging — *Leonard Mangallon*
+- feat(mcp): hors production, un admin connecté à la place d'un client peut connecter un assistant (admin réel au journal d'audit) ; en production le refus reste — *Leonard Mangallon*
+- chore: merge le nom du connecteur client dans staging (« La Plateforme Entrepreneurs.com ») — *Leonard Mangallon*
+- feat(mcp): le connecteur client s'appelle « La Plateforme Entrepreneurs.com » (titre du serveur, ressource OAuth), et le plan note les versions de protocole lues sur staging — *Leonard Mangallon*
+- chore: merge le correctif du MCP client dans staging (compte non client refusé sur notre page) — *Leonard Mangallon*
+- fix(mcp): un compte qui ne peut pas connecter d'assistant (coach, admin, accès suspendu) est refusé sur notre page avant tout jeton, avec « Changer de compte » — *Leonard Mangallon*
+- feat(facturation): « Voir la preuve » sur une ligne d'absence de la revue finance (vers la carte de la séance), et « N preuves à relire » sur le groupe du client — *Leonard Mangallon*
+- fix(coachings): un no-show décompté se saisit sans preuve (facultative, toujours acceptée) ; l'annulation de dernière minute garde sa preuve obligatoire — *Leonard Mangallon*
+- feat(facturation): « Absent » sur un rendez-vous sans séance, et un rendez-vous déplacé n'est plus listé — *Leonard Mangallon*
 ### 2026-12-07
 - fix(messages): la rangée d'actions reste visible quand le menu ⋯ ou les réactions sont ouverts — *Leonard Mangallon*
 - chore: merge main into staging, avec la phase 0 du MCP client (éteinte hors staging) — *Leonard Mangallon*
