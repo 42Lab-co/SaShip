@@ -1,4 +1,32 @@
 ## Commit Log
+### 2026-12-09
+- perf(db): 11 index mesurés sur une branche Neon de la prod + requêtes indexables + cron IA toutes les 5 min (#631) — *Quentin H*
+- fix(immersions): le bandeau n'annonce plus « inscriptions ouvertes » à un invité que la page bloque (#633) — *Quentin H*
+- docs(db): 0161 appliquée sur staging et la prod le 09/12/2026 — *Quentin H*
+- docs(db): durée réelle des index ai_call dans le script d'application — *Quentin H*
+- perf(db): 0161 resserrée après mesure sur une branche Neon de la prod — *Quentin H*
+- fix(immersions): le bandeau n'annonce plus « inscriptions ouvertes » à un invité que la page bloque — *Quentin H*
+- feat(lia): clients/immersion-registration — pourquoi une fiche ne peut pas s'inscrire à une immersion — *Quentin H*
+- perf(ai-consumption): enrichissement toutes les 5 minutes au lieu de chaque minute — *Quentin H*
+- perf(db): index manquants sur ai_call, proactive_proposal, Message, OKR, event_* (audit Neon 09/12/2026) — *Quentin H*
+- fix(lia): l'outil de visibilité (espaces, cours, événements) plantait à chaque appel (#630) — *Quentin H*
+- fix(lia): l'outil de visibilité (espaces, cours, événements) plantait à chaque appel — *Quentin H*
+- chore: merge le MCP client sans interrupteur ni variable dans staging — *Leonard Mangallon*
+- feat(mcp): plus d'interrupteur ni de variable d'environnement, le MCP client existe partout où le code tourne (les plugins OAuth sont toujours chargés, DDL avant le code) — *Leonard Mangallon*
+- docs(mcp): le plan note le connecteur allumé d'office sur staging et le premier appel réel passé par le pipeline (connexion, journal, fenêtres de débit lus en base) — *Leonard Mangallon*
+- chore: merge le connecteur MCP client allumé d'office dans staging — *Leonard Mangallon*
+- feat(mcp): le connecteur est allumé d'office (sans réglage en base il répond), l'interrupteur de /admin/mcp ne sert plus qu'à le couper — *Leonard Mangallon*
+- docs(mcp): la phase 1 est sur staging depuis le 09/12 (DDL jouée, déploiement vérifié de l'extérieur, interrupteur encore coupé) et les deux scripts SQL disent où ils ont été joués — *Leonard Mangallon*
+- chore: merge la phase 1 du MCP client dans staging (pipeline unique, connexions, « Mes assistants IA », interrupteur en base) — *Leonard Mangallon*
+- docs(mcp): le plan note que l'assistant renouvelle bien son accès (lu sur staging le 09/12) et garde les durées par défaut — *Leonard Mangallon*
+- docs(mcp): les consignes du dépôt et le plan décrivent la phase 1 telle que construite, et le harnais vérifie deux cas de route en plus — *Leonard Mangallon*
+- feat(mcp): premier outil d'écriture (update_task, sur la fonction de statut déjà utilisée par le panneau Live Coaching) et harnais pnpm test:mcp-client qui prouve l'isolation entre deux fiches et chaque statut d'accès — *Leonard Mangallon*
+- feat(mcp): « Mes assistants IA » (adresse à copier, étapes, assistants connectés, Déconnecter) et, dans /admin/mcp, l'onglet « Assistants des clients » avec l'interrupteur, l'usage du jour et les connexions — *Leonard Mangallon*
+- feat(mcp): chaque appel passe par un seul pipeline (interrupteur en base, connexion vérifiée à chaque appel, plafonds de débit en Postgres, journal) ; déconnecter un assistant vaut dès l'appel suivant, et une connexion faite à la place d'un client dure une heure sans renouvellement — *Leonard Mangallon*
+- docs(mcp): le plan note la phase 1 telle que construite (étapes faites, choix, ce qu'il reste) — *Leonard Mangallon*
+- feat(mcp): fondation du MCP client, DDL des connexions, du journal et des fenêtres de débit, et helper d'outils (résultats, codes d'erreur, garde d'écriture typée partagée avec Landing) — *Leonard Mangallon*
+- refactor(session): buildUserSession sort de getUserSession (même règles, sans cookie) et le MCP client construit sa session avec, au lieu d'un second résolveur de fiche — *Leonard Mangallon*
+- chore(auth): better-auth et ses deux plugins OAuth passent de 1.7.18 à 1.7.30 (tables inchangées, connexion d'un assistant revérifiée de bout en bout) — *Leonard Mangallon*
 ### 2026-12-08
 - chore: merge le correctif d'audit du MCP client dans staging (une ligne par connexion, nom de la ressource) — *Leonard Mangallon*
 - fix(mcp): une seule ligne d'audit par connexion sous impersonation, la ressource OAuth suit le nom du code, et le plan note la première connexion réussie sur staging — *Leonard Mangallon*
