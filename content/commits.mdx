@@ -1,4 +1,43 @@
 ## Commit Log
+### 2026-12-11
+- feat(coachings): les cases n'apparaissent qu'en mode « Sélectionner » — *Leonard Mangallon*
+- perf(replays): les tuiles de la galerie floutées par le serveur aussi — *Leonard Mangallon*
+- perf(coachings): miniatures floutées par le serveur, plus par le GPU — *Leonard Mangallon*
+- perf(coachings): plus de flou d'arrière-plan sous la case de sélection des cartes — *Leonard Mangallon*
+- fix(coachings): les filtres rejoignent la section « Coachings réalisés » — *Leonard Mangallon*
+- fix(coachings): moins de panneaux en tête de /coachings — *Leonard Mangallon*
+- feat(coachings): « Prochains coachings » en semaine, plus compact, avec la photo du client — *Leonard Mangallon*
+- fix(coaching): un admin garde ses droits quand il se connecte en tant qu'un coach — *Leonard Mangallon*
+- refactor(coaching): un seul choix du type de séance, celui de « Ma facturation » — *Leonard Mangallon*
+- feat(coachings): carte de séance retravaillée, case de sélection sur la vignette, export dans le menu ⋯ — *Leonard Mangallon*
+- fix(coachings): dans la vue liste, le nom de la séance passe à la ligne — *Leonard Mangallon*
+- feat(coachings): « Demi-séance » dans le changement de type en lot — *Leonard Mangallon*
+- test(coachings): la vue liste rend une ligne par séance, la case seulement là où l'on peut retyper — *Leonard Mangallon*
+- fix(coaching): le contrôle admin des actions de séance refuse enfin les non-admins — *Leonard Mangallon*
+- fix(coaching): seul un admin passe pour admin dans le changement de type — *Leonard Mangallon*
+- fix(coachings): le lot exclut toujours No-show décompté et Annulation de dernière minute — *Leonard Mangallon*
+- feat(coachings): une seule liste pour /coachings et la fiche, avec « Changer le type » en lot — *Leonard Mangallon*
+- refactor(coaching): la carte de séance prête pour la liste partagée — *Leonard Mangallon*
+- feat(coachings): action serveur pour changer le type de plusieurs séances — *Leonard Mangallon*
+- refactor(coaching): une seule règle et un seul chemin pour changer le type d'une séance — *Leonard Mangallon*
+- refactor(coachings): la portée de la liste se décide côté serveur, depuis la session — *Leonard Mangallon*
+- feat(palette): taper « attribution » propose /capacity — *Leonard Mangallon*
+- style(capacity): tableaux bord à bord dans leur carte sur tous les onglets — *Leonard Mangallon*
+- feat(capacity): réattribution prévue avec rappel Slack le jour venu, tableau en bas d'Attributions — *Leonard Mangallon*
+- feat(facturation-coachs): prévisionnel (séances et sessions de groupe à venir, estimées) côté finance et coach, relevé repliable et actions regroupées — *Leonard Mangallon*
+- perf(ui): les signaux animés jouent trois temps puis s'arrêtent, et le commentaire CSS cassé est réparé — *Leonard Mangallon*
+- perf(posthog): pas de session replay pour les coachs ni dans le module Meet — *Leonard Mangallon*
+- perf(aura): le panneau ne se redessine plus chaque seconde ni à chaque fragment partiel de transcription — *Leonard Mangallon*
+- feat(fiche-client): interrupteur « Dernière séance / Début » sur le bloc « Depuis la dernière séance » — *Leonard Mangallon*
+- feat(coach-billing): le CSV du relevé indique où envoyer la facture et l'entité à facturer — *Leonard Mangallon*
+- fix(ia) : plus aucun appel aux modèles qu'OpenAI retire le 11/12/2026 ; proactivité moins chère (#636) — *Quentin H*
+- feat(communaute): animateur d'événement parmi toute l'équipe (sans fiche coach, non payé) et coachs hors des effectifs — *Leonard Mangallon*
+- feat(communaute): événements passés en tableau et page de séance repensée — *Leonard Mangallon*
+- perf(ui): pages immobiles au repos (avatar Alfred, pastilles, reflet SCALE) et tâches chargées avec la page — *Leonard Mangallon*
+- fix(ia) : plus aucun appel aux modèles qu'OpenAI retire le 11/12/2026 (gpt-5, gpt-5-mini, gpt-5-nano, gpt-5-pro, o3, o3-pro) — *Quentin H*
+- perf(proactivité) : rédaction sur GPT-6 Luna, plus d'appel payé sur un contexte inchangé ni pour un geste déjà utilisé — *Quentin H*
+- feat(communaute): animateurs d'une série sur cette date ou les suivantes, copiés sur les nouvelles dates ; format déduit du nom, sans sélecteur — *Leonard Mangallon*
+- feat(communaute): animateurs chargés avec la page ; liste des événements avec colonnes Programme, Animateur et Lien (domaine, adresse en infobulle), fond transparent — *Leonard Mangallon*
 ### 2026-12-10
 - feat(communaute): carte « Animateur » sur les nouveaux événements, visible par tous ceux qui gèrent la communauté, rechargement au lieu de disparaître — *Leonard Mangallon*
 - feat(communaute): carte « Animateur » avec avatars des coachs, détection du coach et du format depuis le nom, colonne latérale fixe — *Leonard Mangallon*
