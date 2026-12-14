@@ -1,4 +1,37 @@
 ## Commit Log
+### 2026-12-14
+- feat(scale): bannière de la liste prioritaire de Noël, et surclassement repris après un refus (#638) — *Quentin H*
+- feat(scale): bannière de la liste prioritaire de Noël, et surclassement repris après un refus — *Quentin H*
+- fix(associés): l'invitation part à l'adresse du compte lié, plus à la copie figée — *Quentin H*
+- fix(associés): l'invitation part à l'adresse du compte lié, plus à la copie figée — *Quentin H*
+- feat(coach-billing): une double est payée deux séances, une triple trois (comme le forfait du client) — *Leonard Mangallon*
+- feat(coach-billing): séances sans client réglées depuis le relevé, et l'import rattache mieux (associés, client présent dans l'appel, réunions internes retirées) — *Leonard Mangallon*
+- docs(mcp): le plan décrit les trois corrections de Finances telles que construites et ce qu'elles laissent ouvert — *Leonard Mangallon*
+- feat(mcp): les trois corrections de Finances (catégorie d'une ou plusieurs lignes, libellé / contrepartie / récurrent d'une ligne, nom d'une contrepartie), par les gestes de la page Transactions sortis de leurs actions — *Leonard Mangallon*
+- docs(mcp): le plan décrit les trois lectures de Finances telles que construites — *Leonard Mangallon*
+- feat(mcp): les trois lectures de Finances (synthèse, transactions avec leur catégorie et leurs indicateurs, catégories et lignes à revoir), par les fonctions du tableau de bord et de la page Transactions, sans fichier ni IBAN — *Leonard Mangallon*
+- docs(mcp): Avatar et Offre se créent sur la plateforme et le MCP ne fait que les lire (la décision 8 est close), et Finances s'y lit et s'y corrige sans les imports ni les outils — *Leonard Mangallon*
+- docs(mcp): le plan décrit la phase 2 telle que construite (porte de réflexion, 24 lectures, ressources, prompts, ce qui reste ouvert) et les consignes du dépôt en gardent les règles — *Leonard Mangallon*
+- feat(mcp): les consignes du serveur, trois prompts, le test du manifeste (ressources, prompts, consignes) et le harnais des lectures (sa propre fiche seulement, séance non notée refusée, versions des ressources) — *Leonard Mangallon*
+- fix(coachings): une colonne garde le nom de sa table dans une sous-requête écrite à la main (sans quoi une séance notée se lisait comme non notée, et plusieurs versions de ressources comptaient à vide) — *Leonard Mangallon*
+- feat(mcp): search_academy, list_upcoming_events, get_method_progress et search_help, par les règles de visibilité des pages (programme, audience, FAQ des clients seulement) — *Leonard Mangallon*
+- feat(mcp): list_my_conversations et read_conversation (le coach et l'équipe seulement, jamais un autre client ni un brouillon du coach, sans marquer lu), avec la ressource conversations — *Leonard Mangallon*
+- feat(mcp): list_my_documents et read_document (partagés et réservés au client seulement, jamais un document du coach ni l'adresse d'un fichier), avec la ressource documents — *Leonard Mangallon*
+- feat(mcp): profil business (sans les chiffres du Success Score ni la rémunération), équipe, avatars, offres et charte, par les fonctions que lisent déjà l'app et le MCP landing — *Leonard Mangallon*
+- feat(mcp): list_my_objectives (publiés seulement), list_my_tasks (porteur en libellé, objectif publié seulement) et get_my_focus, avec les ressources objectives, tasks et focus/today — *Leonard Mangallon*
+- feat(mcp): les cinq lectures de séances (liste, séance, transcription paginée, recherche, préparation), toutes derrière la porte de réflexion, avec la ressource sessions et une ressource par séance — *Leonard Mangallon*
+- feat(mcp): get_my_programme et la ressource programme, par la fonction que lit aussi l'agent de l'app (mêmes programmes, même jauge de séances, contrat en lien vers la page) — *Leonard Mangallon*
+- feat(mcp): les liens vers l'app se construisent à un seul endroit, un résultat peut lier une ressource, et une séance fermée répond SESSION_LOCKED avec sa page — *Leonard Mangallon*
+- feat(coachings): la porte de réflexion est une seule fonction serveur, et les agents de l'app ne lisent plus une séance que le client n'a pas notée (liste, détail, recherche, transcription, préparation, chat de la séance) — *Leonard Mangallon*
+- docs(mcp): le plan dit que l'assistant du client fait le travail d'IA (aucun outil n'appelle un de nos modèles, Avatar et Offre compris) et ouvre la décision 8 : la méthode sort-elle avec les outils ? — *Leonard Mangallon*
+- docs(mcp): le plan note le troisième déploiement de staging (sans interrupteur ni variable) et ce qu'il faut jouer en prod avant de fusionner dans main — *Leonard Mangallon*
+- feat(ariane): carte LinkedIn dans le fil, posts attribués (écrit, cité, repartagé), plus de lecture Firecrawl forcée sur un lien LinkedIn — *Leonard Mangallon*
+- feat(coach-billing): grille tarifaire en trois colonnes équilibrées, avec en-têtes — *Leonard Mangallon*
+- feat(coach-billing): exceptions alignées en colonnes, sans date ni badge sur le tarif en vigueur — *Leonard Mangallon*
+- feat(coach-billing): avatars des coachs dans la grille, sans l'encart de priorité — *Leonard Mangallon*
+- feat(coach-billing): tarifs propres à un coach (Matthieu 160 €, séances Board 500 €) — *Leonard Mangallon*
+- fix(replays): admettre les séances terminées dont la source Engram est restée non résolue (client trouvé par le nom ou validé à la main) — *Leonard Mangallon*
+- fix(avatar): la reprise sans outils ne laisse plus de carte « No tools are available » qui faisait abandonner Noah (EOS-770) — *Leonard Mangallon*
 ### 2026-12-11
 - feat(coachings): les cases n'apparaissent qu'en mode « Sélectionner » — *Leonard Mangallon*
 - perf(replays): les tuiles de la galerie floutées par le serveur aussi — *Leonard Mangallon*
