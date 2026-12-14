@@ -1,11 +1,14 @@
 ---
 title: MCP entrepreneurs.com
 owner: Leonard
-status: in-staging
-environment: staging
+status: deployed
+environment: prod
 ---
 
 ## Changelog
+
+### 2026-12-13
+MCP entrepreneurs.com déployé en production : ressource academy, événements à venir, progression méthode, aide, conversations, documents, profil business, objectifs, tâches, focus, séances complètes avec transcription, programme client. Visibilité conditionnée par rôle et état du contenu. Sécurité renforcée : coach et équipe seulement pour conversations, documents partagés seulement.
 
 ### 2026-12-07
 Correctifs d'audit et d'authentification du connecteur MCP. Une seule ligne d'audit par connexion, nom de la ressource OAuth aligné au code, et historique de première connexion réussie tracé en staging. Impersonation admin hors production avec audit réel. Vérification stricte du compte client avant connexion avec refus explicite et option de changement de compte.
