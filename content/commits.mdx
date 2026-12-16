@@ -1,4 +1,36 @@
 ## Commit Log
+### 2026-12-15
+- docs(video): notes pour refaire un film avec l'interface reconstruite (distribution, barre latérale réelle, son coupé) — *Leonard Mangallon*
+- feat(video): « Séance experte » montre aussi que le coach peut changer le type (demi-séance, annulation) — *Leonard Mangallon*
+- feat(video): « Séance experte » sans son, annoncé à l'écran, et côtés expert / coach mis en avant — *Leonard Mangallon*
+- chore: merge les phases 3 à 5 du MCP client (et l'aperçu du coach) dans staging — *Leonard Mangallon*
+- docs(mcp): le plan décrit les phases 3 à 5 telles que construites le 15/12 (92 outils, cœurs partagés avec le web, bogues corrigés, écarts, ce qui reste avant l'ouverture) — *Leonard Mangallon*
+- feat(video): « Séance experte » avec la vraie barre latérale du coach, l'adresse, et la séance comptée pour l'expert et le coach — *Leonard Mangallon*
+- fix(mcp): le rejet web d'un candidat passe par le cœur RH dans la bonne fonction, la porte d'écriture accepte toute portée qui porte son verdict ; list_upcoming_events dit que l'inscription se fait aussi avec rsvp_event ; évaluation du choix d'outil : 58/58 sur les 92 outils — *Leonard Mangallon*
+- feat(video): « Séance experte » s'ouvre sur la fiche du client et montre la séance des deux côtés — *Leonard Mangallon*
+- chore: merge main into staging — *Leonard Mangallon*
+- feat(mcp): les 38 outils Landing passent sur le connecteur client (même noms, mêmes schémas), avec des verrous de ligne sur les blocs et les tests A/B — *Leonard Mangallon*
+- fix(mcp): la ressource tasks annonce aussi un objectif ou un résultat clé renommé, que list_my_tasks affiche — *Leonard Mangallon*
+- feat(mcp): objectifs, résultats clés, tâches et Big 3 depuis l'assistant — *Leonard Mangallon*
+- feat(mcp): le module Social depuis l'assistant (stratégie, calendrier, statistiques, brouillon, programmation) — *Leonard Mangallon*
+- feat(mcp): leçons de l'Académie, inscription aux événements, et le module RH (besoins, candidats) depuis l'assistant — *Leonard Mangallon*
+- feat(video): film « Séance experte » pour les coachs (motion, sans voix) — *Leonard Mangallon*
+- feat(mcp): noter une séance, écrire ses notes, déposer une note dans Mes Documents et écrire à son coach depuis l'assistant — *Leonard Mangallon*
+- feat(coachings): séance experte dans « Type de session », le coach du client rattache la séance d'un expert à sa mission — *Leonard Mangallon*
+- fix(ai): Alfred ne confond plus « Mes assistants IA » (le connecteur MCP du client) avec la page Intégrations (EOS-747), et search_help connaît la page — *Leonard Mangallon*
+- test(mcp): l'évaluation du choix d'outil couvre les écritures de la phase 3 et les modules RH, Social et Landing (les cas d'un outil pas encore construit sont mis de côté) — *Leonard Mangallon*
+- chore(mcp): le cadre des phases 3 et 4, un jeu de fichiers par domaine (données, outils, cas du harnais), la portée d'écriture explicite des cœurs, et les écritures que seul le client peut faire refusées dans tout aperçu — *Leonard Mangallon*
+- feat(mcp): le journal des appels du connecteur client se purge au fil des appels (90 jours, par lots), sans toucher aux lignes des deux anciens serveurs — *Leonard Mangallon*
+- docs(mcp): brouillon de l'annonce aux coachs (titre, puis deux lignes en fil) — *Leonard Mangallon*
+- docs(mcp): brouillon des six entrées FAQ du connecteur client (connexion, ce que voit l'assistant, déconnexion, fin d'accompagnement, aperçu du coach côté client et côté coach), rien d'inséré — *Leonard Mangallon*
+- test(mcp): pnpm mcp-client:tool-choice, Claude reçoit la liste d'outils publiée et une demande de client, et l'on lit quel outil il appelle après get_my_account (29/29 sur les 31 outils) — *Leonard Mangallon*
+- feat(mcp): chaque écriture laisse sa ligne d'audit avec sa connexion, et une création rejouée par l'assistant ne s'écrit qu'une fois (cleIdempotence) — *Leonard Mangallon*
+- chore: merge main dans la branche du MCP client avant les phases 3 à 5 — *Leonard Mangallon*
+- test(mcp): l'aperçu d'un coach dans le harnais (16 cas) et dans le smoke OAuth ; le plan dit ce qui est construit et où il s'en écarte — *Leonard Mangallon*
+- feat(mcp): « Mes assistants IA » nomme le coach d'un aperçu et son heure de fin ; /admin/mcp distingue un aperçu d'une connexion faite à la place du client — *Leonard Mangallon*
+- feat(mcp): ce que lit l'aperçu d'un coach : six outils Finances masqués, documents « Caché au coach » ni listés ni lisibles (leur nombre dit), bloc « apercu » dans get_my_account — *Leonard Mangallon*
+- feat(mcp): l'écran d'autorisation propose au coach la liste de ses clients, et le choix voyage dans un cookie lié à la session et à l'assistant — *Leonard Mangallon*
+- feat(mcp): un coach ouvre pour une heure l'aperçu de ce que voit l'assistant d'un de ses clients (connexion, principal, autorisation) — *Leonard Mangallon*
 ### 2026-12-14
 - feat(scale): bannière de la liste prioritaire de Noël, et surclassement repris après un refus (#638) — *Quentin H*
 - feat(scale): bannière de la liste prioritaire de Noël, et surclassement repris après un refus — *Quentin H*
