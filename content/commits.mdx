@@ -1,5 +1,22 @@
 ## Commit Log
+### 2026-12-17
+- perf(shell): ouvrir une leçon fait 7 appels au serveur au lieu de 48, 1 par minute au lieu de 9 — *Quentin H*
+- feat(scale): bonus de Noël, les séances d'Alec jusqu'au 30/04/2027 pour les acheteurs (#640) — *Quentin H*
+- fix(scale): l'offre de Noël tient jusqu'à 23:59:59.999 le 24/12, calendrier d'Océane épinglé — *Quentin H*
+- feat(scale): bonus de Noël, les séances d'Alec jusqu'au 30/04/2027 pour les acheteurs — *Quentin H*
+- feat(scale): offre de Noël −50 % auto-appliquée (accès prioritaire le 18/12, public jusqu'au 24/12) (#639) — *Quentin H*
+- feat(scale): offre de Noël −50 % auto-appliquée (accès prioritaire le 18/12, public jusqu'au 24/12) — *Quentin H*
+- feat(coach-billing): « Réglages » allégés, la grille générale ne répète plus les exceptions et un tarif propre tient en deux lignes — *Leonard Mangallon*
+- feat(coach-billing): « Réglages » en une page avec « Propre à un coach », demi-séances pour tous les coachs depuis le 01/12, plusieurs personnes prévenues, espace coach toujours ouvert — *Leonard Mangallon*
+- fix(coach-billing): le prévisionnel compte les séances d'expert déjà réservées et montre le mois entier (déjà tenu + à venir) — *Leonard Mangallon*
+- fix(faq): la suggestion FAQ de /support se montre dès qu'un ticket cite un tag et 2 mots du sujet (seuil 0,4 → 1/3, ticket #16315 replays) — *Leonard Mangallon*
+- feat(coach-billing): visite « Ma facturation », une étape à part pour « Déclarer une prime » (upsell, étude de cas…) — *Leonard Mangallon*
+- fix(build): searchParams nullable sur /capacity, direction de la ventilation typée 'in' | 'out' — *Leonard Mangallon*
+- feat(coach-billing): bouton « Télécharger l'annexe (PDF) » retiré de « Ma facturation », le détail reste en CSV — *Leonard Mangallon*
 ### 2026-12-16
+- feat(coach-billing): « Ma facturation » ouverte aux admins avec une fiche coach, qui facturent aussi leurs séances — *Leonard Mangallon*
+- feat(coach-billing): « Gestion Coachs · Facturation » dans ⌘K, et /capacity ouvre l'onglet et le mois de son lien — *Leonard Mangallon*
+- feat(coach-billing): parcours en 4 étapes (coach confirme, équipe confirme, facture, payé), frise et visites guidées, personne prévenue, film « Ma facturation » — *Leonard Mangallon*
 - fix(coach-profil): la barre d'enregistrement dit l'état réel (modifié, enregistré, refusé) au lieu de « non sauvegardées » en permanence — *Leonard Mangallon*
 - feat(coach-billing): « Signaler » coupé côté coach, il corrige lui-même depuis son relevé — *Leonard Mangallon*
 - feat(coach-billing): une séance en 2 × 30 min se lit comme une ligne, chaque moitié avec son lien — *Leonard Mangallon*
