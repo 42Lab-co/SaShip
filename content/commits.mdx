@@ -1,5 +1,44 @@
 ## Commit Log
+### 2026-12-18
+- feat(scale): l'offre de Noël dans l'onglet SCALE de /clients (#644) — *Quentin H*
+- feat(scale): l'offre de Noël dans l'onglet SCALE de /clients — *Quentin H*
+- feat(scale): les produits Noël créés par Entrepreneurs.com ouvrent un billet et une vente HubSpot (#643) — *Quentin H*
+- feat(scale): les produits Noël créés par Entrepreneurs.com ouvrent un billet et une vente HubSpot — *Quentin H*
+- perf(shell): ouvrir une leçon fait 7 appels au serveur au lieu de 48, 1 par minute au lieu de 9 (#641) — *Quentin H*
+- chore: merge main (MCP client, Wrapped 2026) dans la branche des appels du shell — *Quentin H*
+- Merge pull request #642: MCP client et Wrapped 2026 en prod (Wrapped réservé aux admins) — *lmangall-42lab*
+- docs(mcp): les deux DDL du MCP client jouées sur la prod le 18/12, avant la fusion dans main — *Leonard Mangallon*
+- feat(wrapped): Wrapped 2026 réservé aux admins — *Leonard Mangallon*
 ### 2026-12-17
+- chore: merge staging into the main merge — *Leonard Mangallon*
+- chore: merge main into staging (bonus de Noël SCALE porté dans les règles d'événements partagées avec le MCP client) — *Leonard Mangallon*
+- feat(wrapped): add the start screen, client MCP chapter and new soundtrack cues — *Leonard Mangallon*
+- feat(mcp): « Mes assistants IA » nomme la Messagerie (coach et équipe) dans ce que l'assistant peut faire — *Leonard Mangallon*
+- feat(mcp): « Mes assistants IA » retiré du menu du compte, accès direct par /assistants seulement — *Leonard Mangallon*
+- feat(mcp): PostHog MCP Analytics sur le MCP client, sans arguments ni résultats, session par en-tête Mcp-Session-Id, préversions coach comptées au staff — *Leonard Mangallon*
+- feat(mcp): « Mes assistants IA » en deux niveaux, l'adresse et le chemin court d'abord, le guide pas à pas replié, et ce que l'assistant peut faire — *Leonard Mangallon*
+- feat(mcp): « Mes assistants IA » devient un guide pas à pas pour Claude et ChatGPT (logos, adresse et champs à copier, vérification, dépannage) — *Leonard Mangallon*
+- feat(wrapped): stream the count-up sound effects from Vercel Blob — *Leonard Mangallon*
+- feat(wrapped): stream the soundtrack from Vercel Blob — *Leonard Mangallon*
+- feat(security): un compte qui lit la plateforme en masse est signalé dans #alerts (300 pages en 10 min ou 900 en 24 h, PostHog, toutes les 10 min en prod) — *Leonard Mangallon*
+- feat(coach-billing): un tarif à part par type de séance (ongoing à 47,50 €), la grille en une table où « Séance de coaching » et « Absence décomptée » déplient leurs types, « Modifier » sur chaque ligne — *Leonard Mangallon*
+- feat(mcp): PostHog MCP Analytics sur /api/mcp et /api/mcp/landing, sans arguments ni résultats, session par en-tête Mcp-Session-Id — *Leonard Mangallon*
+- feat(coach-billing): le coach confirme son montant quand il veut (l'équipe une fois le mois terminé) et il est prévenu dès que sa dernière séance du mois est tenue — *Leonard Mangallon*
+- fix(mcp): la revue du MCP client, lots JSON-RPC refusés, jeton d'une approbation retirée refusé après reconnexion, clé d'idempotence jamais bloquée ni rejouée à l'aveugle, pas de refresh pour une approbation d'équipe, verrou de notation dit dans la préparation de séance, échéances au jour de Paris, acteur réel gardé dans l'audit RH — *Leonard Mangallon*
+- feat: add Wrapped 2026 page for 42Lab × Entrepreneurs.com — *Leonard Mangallon*
+- perf(shell): ouvrir une leçon fait 7 appels au serveur au lieu de 48, 1 par minute au lieu de 9 — *Quentin H*
+- feat(scale): bonus de Noël, les séances d'Alec jusqu'au 30/04/2027 pour les acheteurs (#640) — *Quentin H*
+- fix(scale): l'offre de Noël tient jusqu'à 23:59:59.999 le 24/12, calendrier d'Océane épinglé — *Quentin H*
+- feat(scale): bonus de Noël, les séances d'Alec jusqu'au 30/04/2027 pour les acheteurs — *Quentin H*
+- feat(scale): offre de Noël −50 % auto-appliquée (accès prioritaire le 18/12, public jusqu'au 24/12) (#639) — *Quentin H*
+- feat(scale): offre de Noël −50 % auto-appliquée (accès prioritaire le 18/12, public jusqu'au 24/12) — *Quentin H*
+- feat(coach-billing): « Réglages » allégés, la grille générale ne répète plus les exceptions et un tarif propre tient en deux lignes — *Leonard Mangallon*
+- feat(coach-billing): « Réglages » en une page avec « Propre à un coach », demi-séances pour tous les coachs depuis le 01/12, plusieurs personnes prévenues, espace coach toujours ouvert — *Leonard Mangallon*
+- fix(coach-billing): le prévisionnel compte les séances d'expert déjà réservées et montre le mois entier (déjà tenu + à venir) — *Leonard Mangallon*
+- fix(faq): la suggestion FAQ de /support se montre dès qu'un ticket cite un tag et 2 mots du sujet (seuil 0,4 → 1/3, ticket #16315 replays) — *Leonard Mangallon*
+- feat(coach-billing): visite « Ma facturation », une étape à part pour « Déclarer une prime » (upsell, étude de cas…) — *Leonard Mangallon*
+- fix(build): searchParams nullable sur /capacity, direction de la ventilation typée 'in' | 'out' — *Leonard Mangallon*
+- feat(coach-billing): bouton « Télécharger l'annexe (PDF) » retiré de « Ma facturation », le détail reste en CSV — *Leonard Mangallon*
 - perf(shell): ouvrir une leçon fait 7 appels au serveur au lieu de 48, 1 par minute au lieu de 9 — *Quentin H*
 - feat(scale): bonus de Noël, les séances d'Alec jusqu'au 30/04/2027 pour les acheteurs (#640) — *Quentin H*
 - fix(scale): l'offre de Noël tient jusqu'à 23:59:59.999 le 24/12, calendrier d'Océane épinglé — *Quentin H*
@@ -14,6 +53,9 @@
 - fix(build): searchParams nullable sur /capacity, direction de la ventilation typée 'in' | 'out' — *Leonard Mangallon*
 - feat(coach-billing): bouton « Télécharger l'annexe (PDF) » retiré de « Ma facturation », le détail reste en CSV — *Leonard Mangallon*
 ### 2026-12-16
+- feat(coach-billing): « Ma facturation » ouverte aux admins avec une fiche coach, qui facturent aussi leurs séances — *Leonard Mangallon*
+- feat(coach-billing): « Gestion Coachs · Facturation » dans ⌘K, et /capacity ouvre l'onglet et le mois de son lien — *Leonard Mangallon*
+- feat(coach-billing): parcours en 4 étapes (coach confirme, équipe confirme, facture, payé), frise et visites guidées, personne prévenue, film « Ma facturation » — *Leonard Mangallon*
 - feat(coach-billing): « Ma facturation » ouverte aux admins avec une fiche coach, qui facturent aussi leurs séances — *Leonard Mangallon*
 - feat(coach-billing): « Gestion Coachs · Facturation » dans ⌘K, et /capacity ouvre l'onglet et le mois de son lien — *Leonard Mangallon*
 - feat(coach-billing): parcours en 4 étapes (coach confirme, équipe confirme, facture, payé), frise et visites guidées, personne prévenue, film « Ma facturation » — *Leonard Mangallon*
