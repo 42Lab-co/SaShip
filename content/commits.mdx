@@ -1,5 +1,28 @@
 ## Commit Log
+### 2026-12-21
+- fix(messages): un message programmé part dans le fil où il a été écrit, avec sa citation « Répondre » (il arrivait toujours dans le fil principal de la fiche, sans citation) — *Leonard Mangallon*
+- fix(messages): un message programmé part avec ses pièces jointes (fichiers et Mes Documents) ; elles restaient dans le composeur du coach et le client recevait le texte seul — *Leonard Mangallon*
+- feat(communaute): carte des membres pour les clients, annuaire en tableau avec filtres, tri et coachs, carte Proximité alignée sur les mêmes bulles — *Leonard Mangallon*
+- feat(mcp): search_academy cherche aussi dans le contenu des leçons (leur texte et la transcription de leur vidéo, celle du RAG) et rend un court extrait du passage — *Leonard Mangallon*
+- feat(okr): l'objectif de CA à 1 an du client affiché sur la page Objectifs (client et coach), repris de l'onboarding puis de chaque Success Score, source en infobulle — *Leonard Mangallon*
+- feat(mcp): l'aperçu staff se choisit par prénom, nom, associé ou entreprise, avec la photo du client, au-delà des 40 premiers — *Leonard Mangallon*
+- fix(coachings): le questionnaire qui débloque une séance suit le thème clair ou sombre (sa carte restait noire en clair) — *Leonard Mangallon*
+- fix(mcp): l'aperçu staff dit son heure de fin à l'heure de Paris, et qu'il faut reconnecter l'assistant pour continuer — *Leonard Mangallon*
+- feat(coaching): un check-up se reconnaît aussi à son créneau d'1 h 30 dans l'agenda, et un programme n'en a qu'un — *Leonard Mangallon*
+- feat(ops): les warnings et erreurs des logs Vercel de production arrivent dans #alerts (log drain) — *Leonard Mangallon*
+- feat(mcp): guide pas à pas pour connecter Claude sur /mcp, avec ses écrans redessinés — *Leonard Mangallon*
 ### 2026-12-18
+- fix(mcp): l'aperçu ouvert par l'équipe est en lecture seule pour un admin aussi (il gardait l'écriture) — *Leonard Mangallon*
+- fix(welcome-calls): un programme annulé sort du suivi et ne peut plus s'inscrire, un ancien client ne reçoit plus le mail de bienvenue — *Leonard Mangallon*
+- feat(mcp): l'aperçu staff s'ouvre en prod sur tout client pour un admin, sur ses clients pour un coach (fin des fiches de démo seules) — *Leonard Mangallon*
+- feat(mcp): /mcp remplace /assistants : version coach et admin, entrée « MCP (connecteur) » dans la barre latérale du client — *Leonard Mangallon*
+- perf(cpu): garder les connexions à la base 2 min sur Vercel, ignorer les phrases partielles Recall — *Quentin H*
+- feat(scale): un paiement mis en attente (catégorie pleine) ouvre l'accès SCALE (#646) — *Quentin H*
+- feat(scale): un paiement mis en attente (catégorie pleine) ouvre l'accès SCALE — *Quentin H*
+- feat(scale): « dont X promo de Noël » sur les cartes par catégorie, à la place du bloc de Noël (#645) — *Quentin H*
+- feat(scale): « dont X promo de Noël » sur les cartes par catégorie, à la place du bloc de Noël — *Quentin H*
+- feat(expert): la date d'une séance sans mission ouvre la séance — *Leonard Mangallon*
+- feat(welcome-calls): le programme de chaque client dans le suivi, la liste Zoom et l'export CSV — *Leonard Mangallon*
 - feat(scale): l'offre de Noël dans l'onglet SCALE de /clients (#644) — *Quentin H*
 - feat(scale): l'offre de Noël dans l'onglet SCALE de /clients — *Quentin H*
 - feat(scale): les produits Noël créés par Entrepreneurs.com ouvrent un billet et une vente HubSpot (#643) — *Quentin H*
