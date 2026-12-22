@@ -1,5 +1,27 @@
 ## Commit Log
+### 2026-12-22
+- fix(tour): la bulle d'une visite guidée est mesurée dès sa première étape et défile si elle dépasse l'écran, ses boutons restent atteignables (« Réglages » de la facturation) — *Leonard Mangallon*
+- feat(mcp): create_support_ticket ouvre un ticket au support depuis l'assistant du client (marqué MCP, l'aide d'abord, puis ticket ou appel au choix), création Zendesk partagée avec /support et Alfred — *Leonard Mangallon*
+- feat(mcp): Mon Focus en lecture seule dans le MCP client, set_big3 et check_focus_item retirés (la Big 3 se pose et se coche sur la plateforme) — *Leonard Mangallon*
+- fix(analytics): Vercel Analytics ne se charge plus sur les landings des clients, comme PostHog — *Leonard Mangallon*
+- fix(posthog): PostHog ne tourne plus sur les landings des clients (leurs statistiques viennent de notre base), et ses appels passent pour les visiteurs non connectés de la plateforme et sur get-entrepreneurs.com au lieu d'un 404 ou d'un renvoi vers la connexion — *Leonard Mangallon*
+- fix(engram): la recherche des appels de vente attend 65 s au lieu de 30 (Engram s'arrête à 60 et son 504 est réessayé), et un délai dépassé nomme Engram dans les logs — *Leonard Mangallon*
+- fix(okr): une valeur décimale ou trop grande ne fait plus échouer la mise à jour d'un résultat clé, l'agent annonce le nombre enregistré, et une cible sous le départ n'est plus « terminée » trop tôt — *Leonard Mangallon*
+- fix(onboarding): un double clic sur le micro ne lance plus deux enregistrements mélangés dans un fichier illisible (Gladia 400) ; un audio enregistré mais non transcrit est annoncé et laisse continuer, et la raison de Gladia est journalisée sans lien — *Leonard Mangallon*
+- fix(collaborateurs): la détection en séance demande la réflexion adaptative à Haiku 5.5, sans budget ni avertissement (requête envoyée identique) — *Leonard Mangallon*
+- fix(social): un retour de LinkedIn sans session mène à la connexion avec une explication au lieu d'une erreur 500 ; un accès refusé est expliqué, l'application mobile renvoie vers un ordinateur, et les adresses de retour hors du site sont refusées — *Leonard Mangallon*
+- fix(claap): la synchro quotidienne ne renvoie plus les vieux appels de vente (déjà importés, ou sans rien à importer deux semaines après) ; un enregistrement muet ou supprimé de Claap est ignoré au lieu d'échouer chaque matin — *Leonard Mangallon*
+- fix(ai): l'Offre et l'assistant de séance répondent une erreur 400 claire à une requête sans messages, au lieu de planter (500) — *Leonard Mangallon*
+- feat(mcp): get_platform_guide donne à l'assistant le plan de la plateforme (pages, où cliquer, où créer, modèle de lien d'un élément), search_help lit le même plan, consignes ramenées sous 2 048 caractères — *Leonard Mangallon*
+- fix(ai): les rapports lisent aussi les coachings pour trouver leurs thèmes et ne perdent plus la base de connaissances (réponse coupée à 2000 tokens) ; plus de strict ni de temperature ignorés par Haiku 5.5 — *Leonard Mangallon*
+- feat(pause): la fenêtre et les mails de pause disent que les paiements continuent aux dates prévues — *Leonard Mangallon*
+- fix(realtime): coupures Ably plus remontées comme exceptions, « en train d'écrire » envoyé toutes les 2 s au plus (la limite Ably sautait dans /messages), et écran d'erreur en français avec « Recharger la page », signalé à PostHog — *Leonard Mangallon*
+- fix(stale-tab): un onglet plus ancien que la version déployée cesse ses appels refusés et propose « Nouvelle version disponible » ; le sondage de la Lettre garde ses réponses quand l'enregistrement échoue — *Leonard Mangallon*
 ### 2026-12-21
+- fix(scale): une vente refusée par HubSpot (adresse invalide) est signalée une fois avec sa commande puis réessayée une fois par jour, au lieu d'échouer toutes les 5 minutes — *Leonard Mangallon*
+- fix(live-coaching): plus de température envoyée à Haiku 5.5, qui l'ignorait avec un avertissement à chaque appel ; l'appel explicite à Gemini garde 0 — *Leonard Mangallon*
+- feat(bi): « Rétention » devient « Engagement » sur Adoption produit (onglet, cartes, AURA, churn) ; ⌘K trouve la page avec les deux mots — *Leonard Mangallon*
+- feat(mcp): guide pas à pas pour connecter ChatGPT sur /mcp, avec ses écrans redessinés ; sur téléphone, l'étape de l'adresse ne sort plus de l'écran — *Leonard Mangallon*
 - fix(messages): un message programmé part dans le fil où il a été écrit, avec sa citation « Répondre » (il arrivait toujours dans le fil principal de la fiche, sans citation) — *Leonard Mangallon*
 - fix(messages): un message programmé part avec ses pièces jointes (fichiers et Mes Documents) ; elles restaient dans le composeur du coach et le client recevait le texte seul — *Leonard Mangallon*
 - feat(communaute): carte des membres pour les clients, annuaire en tableau avec filtres, tri et coachs, carte Proximité alignée sur les mêmes bulles — *Leonard Mangallon*
