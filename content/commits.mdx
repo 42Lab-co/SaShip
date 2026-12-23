@@ -1,5 +1,19 @@
 ## Commit Log
+### 2026-12-23
+- fix(coach-billing): tarif propre à un coach, la fenêtre défile jusqu'à « Enregistrer » et « Ce mois-ci » permet d'antidater en un clic — *Leonard Mangallon*
+- feat(mcp): l'assistant du client sait qu'une séance s'ouvre par ses réponses aux cinq questions de la page, les lui pose sans répondre à sa place, et peut le lui expliquer — *Leonard Mangallon*
+- fix(mcp): la recherche par le sens du MCP coaching sans client nommé trouve les bons passages (index compact, 1 000 candidats reclassés), et les filtres secteur, programme et type rendent enfin 50 résultats — *Leonard Mangallon*
+- feat(facturation): menu ⋮ sur chaque séance de « Ma facturation » (ouvrir, changer le type, supprimer une séance enregistrée, saisie à la main ou une moitié, écrire à l'expert ou au coach référent avec le message déjà commencé) — *Leonard Mangallon*
+- docs(facturation): le check-up d'1 h 30 est payé 142,50 € en prod depuis le 01/12/2026 — *Leonard Mangallon*
+- feat(mcp): l'onglet « MCP » de « Adoption produit » a un graphique par jour (appels d'outils, clients actifs, page vue, avec les noms au survol), des cartes compactes, et les dates de première et dernière visite de la page — *Leonard Mangallon*
+- fix(mcp): search_my_sessions rend entier le résumé des trois premières séances trouvées, même quand seule leur transcription ressort, et dit quand un texte est coupé et où lire la suite — *Leonard Mangallon*
+- feat(mcp): l'usage du MCP client se lit dans un onglet « MCP » de « Adoption produit » (admins seuls) : appels d'outils des clients à part de ceux de l'équipe, tableau des connexions avec qui est derrière chacune (client ou équipe, preuve PostHog), visites de la page, et deux entrées ⌘K — *Leonard Mangallon*
+- feat(mcp): côté coach et admin, « Connecter mon assistant » ouvre le choix de l'assistant dès le haut de la page, avec « J'ai un autre assistant », et le second bouton d'aperçu est retiré — *Leonard Mangallon*
 ### 2026-12-22
+- feat(mcp): le film d'annonce d'une minute remplace l'exemple de conversation en haut de « Mes assistants IA » — *Leonard Mangallon*
+- feat(mcp): la page « Mes assistants IA » refaite (choix de l'assistant et étapes en fenêtres, exemple de conversation animé, FAQ repliée), et la version coach dit ce que l'aperçu ne montre pas — *Leonard Mangallon*
+- fix(immersions): sur une fiche Duo/Trio, « Je ne participe pas » ne vaut que pour la personne qui répond, l'invitation reste ouverte pour ses associés et la fiche ne décline que lorsque tous ont refusé — *Leonard Mangallon*
+- fix(rag): un résumé de séance trop long garde son texte entier avec un vecteur par partie (seul le début était encodé), une séance protégée, supprimée ou passée sur une autre fiche ne sort plus de la recherche, liste d'actions comprise, et une séance est réindexée après l'écriture de son résumé ou de ses actions ; trois scripts de rattrapage (rag:repair-session-knowledge, rag:embed-long-passages, rag:reindex-missing) — *Leonard Mangallon*
 - fix(tour): la bulle d'une visite guidée est mesurée dès sa première étape et défile si elle dépasse l'écran, ses boutons restent atteignables (« Réglages » de la facturation) — *Leonard Mangallon*
 - feat(mcp): create_support_ticket ouvre un ticket au support depuis l'assistant du client (marqué MCP, l'aide d'abord, puis ticket ou appel au choix), création Zendesk partagée avec /support et Alfred — *Leonard Mangallon*
 - feat(mcp): Mon Focus en lecture seule dans le MCP client, set_big3 et check_focus_item retirés (la Big 3 se pose et se coche sur la plateforme) — *Leonard Mangallon*
