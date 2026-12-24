@@ -1,5 +1,19 @@
 ## Commit Log
+### 2026-12-24
+- feat(facturation): le coach principal change le type d'une séance d'expert depuis « Ma facturation », et une demi-séance devient un no-show en un geste — *Leonard Mangallon*
 ### 2026-12-23
+- feat(scale): mail de confirmation des achats de Noël, envoyé par la plateforme (#648) — *Quentin H*
+- feat(scale): relever une capacité et émettre les billets des paiements en attente — *Quentin H*
+- fix(scale): lancer le script du mail de Noël avec la condition react-server — *Quentin H*
+- feat(scale): mail de confirmation des achats de Noël, envoyé par la plateforme (job toutes les 5 minutes, coupé par défaut) et script de rattrapage — *Quentin H*
+- fix(wrapped): « Ta carte » montre la photo de chaque client à la position de sa ville, sans trait, point ni nom de ville — *Leonard Mangallon*
+- fix(avatar): un item rejeté sort de l'export PDF, de la fiche, du panneau, de la vue coach et de ce que lisent les autres agents (EOS-785, EOS-786) — *Leonard Mangallon*
+- feat(wrapped): « Entre nous », un chapitre privé du Wrapped des coachs, visible du seul coach concerné — *Leonard Mangallon*
+- fix(wrapped): les deux Wrapped tiennent sur téléphone (barre du haut, titres, cartes, légendes) — *Leonard Mangallon*
+- fix(wrapped): les coachs partis n'y ont plus accès, et les chapitres réservés aux admins ne quittent plus le serveur — *Leonard Mangallon*
+- fix(wrapped): le son de la prise est servi depuis Vercel Blob, comme tous les autres — *Leonard Mangallon*
+- fix(wrapped): les trois derniers sons du Wrapped des coachs sont servis depuis Vercel Blob — *Leonard Mangallon*
+- feat(wrapped): le Wrapped des coachs (/wrapped/coach), le chapitre « Le MCP client » avec sa prise et son bruitage, « Hors roadmap » étoffé, et les coachs qui ouvrent /wrapped renvoyés vers leur version — *Leonard Mangallon*
 - fix(coach-billing): tarif propre à un coach, la fenêtre défile jusqu'à « Enregistrer » et « Ce mois-ci » permet d'antidater en un clic — *Leonard Mangallon*
 - feat(mcp): l'assistant du client sait qu'une séance s'ouvre par ses réponses aux cinq questions de la page, les lui pose sans répondre à sa place, et peut le lui expliquer — *Leonard Mangallon*
 - fix(mcp): la recherche par le sens du MCP coaching sans client nommé trouve les bons passages (index compact, 1 000 candidats reclassés), et les filtres secteur, programme et type rendent enfin 50 résultats — *Leonard Mangallon*
