@@ -1,4 +1,13 @@
 ## Commit Log
+### 2026-12-28
+- fix(scale): un billet SCALE n'est plus pris pour un programme : deal HubSpot rattaché au billet, écran de fin de billet en boucle, audiences des campagnes, alerte de renouvellement, taux NPS, démarrage tardif — *Leonard Mangallon*
+- fix(relances): la relance « nouveau trimestre » ne fait plus tomber toutes les relances de programme pendant les dix premiers jours ouvrés de chaque trimestre — *Leonard Mangallon*
+- feat(engram): une séance prévue sur 35 min ou moins en fin de programme est créée en offboarding, même sous un titre générique — *Leonard Mangallon*
+- fix(social): une adresse LinkedIn inutilisable (nom, site, page entreprise) est refusée et redemandée, et « Continuer sans LinkedIn » laisse avancer qui n'a pas de profil — *Leonard Mangallon*
+- feat(adoption): clearer MCP tab with one line per client and the assistant's reasons, and log tool calls refused for invalid arguments — *Leonard Mangallon*
+- fix(success-score): un acheteur qui n'a qu'un billet SCALE ne reçoit plus le point de progression M0 (email et notification) ; un vrai client qui a aussi un billet reste mesuré — *Leonard Mangallon*
+- feat(engram): un enregistrement où seul le coach était dans l'appel est créé en no-show décompté, plus jamais divisé en demi-séance — *Leonard Mangallon*
+- fix(objectifs): les mesures gardent leur ordre de création, le même sur la page et pour l'assistant (EOS-788) — *Leonard Mangallon*
 ### 2026-12-24
 - feat(facturation): le coach principal change le type d'une séance d'expert depuis « Ma facturation », et une demi-séance devient un no-show en un geste — *Leonard Mangallon*
 ### 2026-12-23
