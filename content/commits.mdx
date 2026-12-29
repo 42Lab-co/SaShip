@@ -1,5 +1,23 @@
 ## Commit Log
+### 2026-12-29
+- style(facturation coachs): les étiquettes de la colonne « Coach » s'alignent au bord droit, le rôle à côté du nom et « En retard » dessous — *Leonard Mangallon*
+- feat(facturation coachs): le montant fixe d'un coach s'ajoute à ses séances ou les remplace, au choix dans le crayon de « Propre à un coach » — *Leonard Mangallon*
+- feat(facturation coachs): la finance a toutes les primes en attente dans un onglet et les valide d'un coup, elle est prévenue de chaque prime déclarée, une régularisation compte sans validation, et les cartes du haut suivent les quatre étapes d'un relevé — *Leonard Mangallon*
+- fix(coach-billing): une fois le montant confirmé par l'équipe, la fenêtre de la finance garde « À vérifier sur le PDF » et prend encore la facture, jusqu'au paiement — *Leonard Mangallon*
+- feat(sécurité): un compte qui devient admin, créé ou promu depuis /admin/users, est signalé dans #alerts avec le nom de qui a donné l'accès — *Leonard Mangallon*
+- fix(messages): sendSystemDM ne peut plus être appelée depuis un navigateur pour écrire au nom de n'importe qui, elle quitte le fichier d'actions pour lib/club/system-dm.server.ts — *Leonard Mangallon*
+- fix(accès): un client ne peut plus lire ni modifier la fiche d'un autre par une server action, les séances en attente et le lien d'une séance sont réservés à qui y a droit, et les fonctions des tâches de fond ne sont plus appelables du navigateur — *Leonard Mangallon*
+- feat(facturation coachs): une régularisation, en moins ou en plus, se déclare sur « Ma facturation » et se valide comme une prime, et un seul bouton « Ajouter » ouvre séance, prime ou régularisation — *Leonard Mangallon*
+- fix(accès): les server actions lisent l'appelant dans la session, plus dans un argument envoyé par le navigateur — *Leonard Mangallon*
+- feat(messages): un rappel part au client avant chaque séance au nom de son coach (dès le 30/12), et la page « Messages programmés » : envois à plusieurs clients, « Mes textes », invitations à réserver, brouillons à valider, origine de chaque message enregistrée — *Leonard Mangallon*
 ### 2026-12-28
+- fix(scale): un billet SCALE payé avec le code scale2027 (−20 %) est livré au lieu d'être refusé, le journal dit pourquoi un paiement public échoue, et le second paiement du 27/12 attend son remboursement — *Leonard Mangallon*
+- feat(support): le ticket dans Slack liste les réponses de la FAQ affichées pendant la saisie et celles que le client a ouvertes — *Leonard Mangallon*
+- fix(associés): réinviter un associé révoqué ou expiré reprend son accès au lieu d'échouer, et l'erreur n'affiche plus la requête SQL — *Leonard Mangallon*
+- fix(coach-billing): le CSV du relevé renvoie vers « Ma facturation » pour déposer la facture, au lieu de l'envoyer par mail — *Leonard Mangallon*
+- fix(coach-billing): une fois le montant confirmé par l'équipe, la fenêtre de la finance garde « À vérifier sur le PDF » et prend encore la facture, jusqu'au paiement — *Leonard Mangallon*
+- feat(okr): les objectifs posés à l'avance ont leur section « À venir », avec une date de démarrage à choisir, « Démarrer maintenant » et une échéance qui ne s'affiche plus un jour trop tard — *Leonard Mangallon*
+- fix(coaching): une échéance illisible écrite par l'IA (« 2027--01-18 ») ne fait plus perdre toutes les actions d'une séance importée, l'action est créée sans échéance — *Leonard Mangallon*
 - fix(scale): un billet SCALE n'est plus pris pour un programme : deal HubSpot rattaché au billet, écran de fin de billet en boucle, audiences des campagnes, alerte de renouvellement, taux NPS, démarrage tardif — *Leonard Mangallon*
 - fix(relances): la relance « nouveau trimestre » ne fait plus tomber toutes les relances de programme pendant les dix premiers jours ouvrés de chaque trimestre — *Leonard Mangallon*
 - feat(engram): une séance prévue sur 35 min ou moins en fin de programme est créée en offboarding, même sous un titre générique — *Leonard Mangallon*
