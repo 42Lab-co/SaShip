@@ -1,5 +1,51 @@
 ## Commit Log
+### 2026-12-30
+- feat(facturation coachs): une session de groupe du relevé ouvre la page de son événement, côté coach et côté finance — *Leonard Mangallon*
+- feat(facturation): l'équipe ajoute une prime ou une régularisation, et l'onglet montre tout ce qui est compté — *Leonard Mangallon*
+- feat(immersions): richer participants table with coach, payments, registration status and contact buttons — *Leonard Mangallon*
+- docs(finances): la commande de reclassement a été jouée sur la prod le 30/12/2026 — *Leonard Mangallon*
+- fix(finances): la commande de reclassement laisse aussi les lignes et sous-catégories qu'une personne a modifiées hors import — *Leonard Mangallon*
+- feat(finances): une commande reclasse les lignes que l'import a rangées dans une catégorie contraire à leur sens (simulation par défaut, rien n'est écrit sans un plan relu, retour en arrière possible) — *Leonard Mangallon*
+- fix(facturation coachs): une masterclass est payée 120 € de l'heure et une session Q&A 80 €, reconnue à son nom ou au format annoncé dans sa description — *Leonard Mangallon*
+- fix(bibliothèque IA): le prompt s'affiche en entier, seule la page défile, et le formulaire des admins aussi — *Leonard Mangallon*
+- fix(landing): une image envoyée par le lien de l'assistant IA s'enregistre à nouveau dans Mes Documents, elle était refusée faute d'auteur — *Leonard Mangallon*
+- fix(finances): à l'import, une sortie ne reprend plus la catégorie d'une entrée au même libellé, et inversement — *Leonard Mangallon*
+- fix(alertes): le message de 9 h ne liste plus ce qui n'appelle aucune action : onglets ouverts avant un déploiement (gardés pour une rafale), robot qui cherche une faille, absence sans transcription, Better Auth au démarrage — *Leonard Mangallon*
+- fix(live coaching): une séance ne prend plus le bot du rendez-vous suivant, réservé pendant l'appel — *Leonard Mangallon*
+- fix(rapport IA): un rapport lit toutes les séances du client, les plus anciennes ne sont plus laissées de côté sans le dire — *Leonard Mangallon*
+- fix(lecture seule): un client en pause ou dont l'accompagnement est terminé lit pourquoi son clic est refusé sur ses actions, ses objectifs et ses avatars, au lieu d'un écran d'erreur — *Leonard Mangallon*
+- fix(finances): un remboursement payé par le client n'est plus rangé par l'IA dans « Remboursements reçus », et une ligne refusée n'écrit plus qu'un avertissement par lot — *Leonard Mangallon*
+- feat(menu): la fenêtre « Le menu se replie, s'épingle et se cherche » ne s'ouvre plus chez les coachs et les admins — *Leonard Mangallon*
+- feat(bibliothèque IA): les admins ajoutent, modifient, masquent et déplacent les prompts depuis la page, et chaque changement est gardé — *Leonard Mangallon*
+- feat(facturation coachs): une régularisation déclarée par un coach se valide ou se refuse comme une prime, dans le même onglet, et un relevé ne se confirme pas tant qu'elle attend — *Leonard Mangallon*
+- feat(bibliothèque IA): les admins ouvrent la page des clients, depuis « Accès rapide » dans leur menu — *Leonard Mangallon*
+- fix(finances): un relevé BRED (Banque Populaire) n'est plus compté en double, seules les opérations du compte principal sont importées et vérifiées avec les totaux de la banque — *Leonard Mangallon*
+- fix(accès): les participants d'une immersion, les documents écrits avec un agent et les fichiers de la bibliothèque ne s'ouvrent plus qu'à ceux qui y ont droit, et un message modifié dans un chat reçoit enfin sa réponse — *Leonard Mangallon*
+- feat(bibliothèque IA): « Utiliser avec » devient un menu : ChatGPT ou Claude, où le prompt arrive déjà écrit, ou l'un de nos agents, le plus adapté en premier — *Leonard Mangallon*
+- feat(bibliothèque IA): la page est refaite : la liste des prompts à gauche, le prompt ouvert à droite avec ce qu'il faut préparer, et un bouton qui l'ouvre directement avec Alfred ou Héloïse — *Leonard Mangallon*
+- feat(bibliothèque IA): les 7 GPT, arrêtés par OpenAI le 11/12, sont retirés de la page ; les prompts restent — *Leonard Mangallon*
+- docs(scale): le second achat avec le même email est une place à nommer, plus un doublon en attente — *Leonard Mangallon*
+- fix(scale): une seconde place SCALE payée avec le même email est donnée tout de suite, à nommer dans « Tes proches à SCALE », et toute place payée mais pas attribuée prévient #alerts — *Leonard Mangallon*
+- feat(search): se connecter en tant qu'un associé depuis ⌘K ouvre sa propre session, pas celle du titulaire de la fiche — *Leonard Mangallon*
+- fix(messages): survoler un lien vers un site illisible affiche le nom du site sans poster une erreur 502 dans #alerts — *Leonard Mangallon*
+- fix(finances): un relevé Banque Populaire qui commence ou finit à découvert est contrôlé avec les totaux de la banque, comme les autres — *Leonard Mangallon*
+- fix(finances): un même relevé déposé deux fois, même dans un seul envoi, n'est plus importé qu'une fois, et un import en erreur dont les opérations sont encore là compte comme déjà importé — *Leonard Mangallon*
+- fix(accès): les offres, les avatars et les conversations IA d'un client ne peuvent plus être lus ni modifiés que par ceux qui y ont droit, même par un appel direct ou en passant par l'agent, et les actions d'agenda et d'objectifs que plus rien n'appelait sont supprimées — *Leonard Mangallon*
+- fix(social): connecter un compte LinkedIn déjà actif sur un autre profil de la fiche est expliqué au lieu d'une erreur 500 — *Leonard Mangallon*
+- fix(social): une lecture LinkedIn trop lente est retentée une fois, puis signalée dans le résumé de 9 h avec le nom du profil au lieu d'une erreur immédiate dans #alerts — *Leonard Mangallon*
+- fix(scale): le paiement du 27/12 à 17 h 39 n'est plus bloqué en attente d'un remboursement — *Leonard Mangallon*
+- fix(facturation coachs): un coaching de groupe ou un Q&A est payé selon sa durée prévue, 80 € de l'heure, au lieu d'un montant fixe de 120 € — *Leonard Mangallon*
 ### 2026-12-29
+- fix(finances): une ligne oubliée à la lecture d'un relevé Banque Populaire est remise au lieu de faire échouer l'import, et l'avertissement de police des PDF ne poste plus dans #alerts — *Leonard Mangallon*
+- fix(accès): la fiche d'un client, ses notes privées, tickets, factures, contrat et signaux de renouvellement ne s'ouvrent plus qu'à ceux qui y ont accès, même par un appel direct, et une séance protégée ne sort du serveur qu'avec son mot de passe — *Leonard Mangallon*
+- fix(scale): les changements de quota sont journalisés, plafonnés à la capacité de l'événement et refusés depuis une page périmée — *Leonard Mangallon*
+- style(onglets): toutes les barres d'onglets et les petits choix de l'app prennent le look de /capacity : une pastille rouge qui glisse, un simple contour dans les cartes et les fenêtres, une ligne soulignée quand un autre menu est au-dessus — *Leonard Mangallon*
+- feat(messages): les admins voient sur /admin/messages-programmes tout ce qui part au nom des coachs et coupent les rappels d'un coach ou d'une séance, et tout admin a « Mes messages » pour écrire à n'importe quel client en son nom, maintenant ou plus tard — *Leonard Mangallon*
+- feat(alertes): les logs Vercel postent les erreurs tout de suite, les warnings en un résumé à 9 h et ce qui part en rafale, le bruit connu ne poste plus — *Leonard Mangallon*
+- feat(mcp): l'ancien connecteur landing est coupé, ses liens ne répondent plus que comment passer au connecteur de La Plateforme — *Leonard Mangallon*
+- fix(accès): les séances, rapports IA, roadmap et facturation d'un client ne s'ouvrent plus qu'à ceux qui ont accès à sa fiche, même par un appel direct, et les pages Rapports et Connaissance IA sont réservées à l'équipe — *Leonard Mangallon*
+- feat(mcp): le connecteur landing est remplacé par le MCP client, plus aucun jeton landing créé, et un compte partagé s'y connecte avec son email et son mot de passe (/demo garde la demande de connexion, « Changer de compte » sur la page d'aperçu) — *Leonard Mangallon*
+- style(capacité): les onglets de la page passent sur une barre de verre où celui qui est ouvert porte une pastille rouge qui glisse, et ceux de la facturation sur une ligne plus légère avec leur icône et leur nombre — *Leonard Mangallon*
 - style(facturation coachs): les étiquettes de la colonne « Coach » s'alignent au bord droit, le rôle à côté du nom et « En retard » dessous — *Leonard Mangallon*
 - feat(facturation coachs): le montant fixe d'un coach s'ajoute à ses séances ou les remplace, au choix dans le crayon de « Propre à un coach » — *Leonard Mangallon*
 - feat(facturation coachs): la finance a toutes les primes en attente dans un onglet et les valide d'un coup, elle est prévenue de chaque prime déclarée, une régularisation compte sans validation, et les cartes du haut suivent les quatre étapes d'un relevé — *Leonard Mangallon*
