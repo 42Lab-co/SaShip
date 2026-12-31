@@ -1,5 +1,33 @@
 ## Commit Log
+### 2026-12-31
+- feat(alertes): le récepteur des logs Vercel sait prévenir #alerts pour la Communauté, avec ses propres compteurs — *Leonard Mangallon*
+- fix(sso): un compte de l'équipe n'entre plus par la Communauté, une session « en tant que » n'en sort plus ; /login dit de se connecter directement — *Leonard Mangallon*
+- feat(immersions): le menu d'un participant mène à ses objectifs, son entreprise, son CA et ses séances — *Leonard Mangallon*
+- feat(alertes): une même action refusée en boucle est signalée dans #alerts — *Leonard Mangallon*
+- fix(accès): limites par compte et alertes pendant une attaque — *Leonard Mangallon*
+- fix(messages): un compte ne suit que ses propres conversations — *Leonard Mangallon*
+- fix(accès): l'état des actions d'une séance et le retour d'une intégration ne répondent qu'à qui y a droit — *Leonard Mangallon*
+- fix(messages): l'aperçu d'un lien ne lit plus que des pages publiques d'internet — *Leonard Mangallon*
+- fix(accès): « Suivi client » est fermé aux experts externes, la page et le PDF d'une séance pas encore notée n'en envoient plus le contenu, les essais de mot de passe d'une séance sont limités et une note interne n'accepte que les fichiers déposés pour ce client — *Leonard Mangallon*
+- fix(replays): les miniatures de séance sont faites dans l'app, sans le service vidéo Railway en panne depuis le 19/12 — *Leonard Mangallon*
+- feat(sécurité): une connexion envoyée par un programme est refusée en production et signalée dans #alerts — *Leonard Mangallon*
+- fix(auth): l'inscription publique est fermée, les codes de connexion sont limités par compte et un mail de vérification refusé ne s'écrit qu'une fois dans les logs — *Leonard Mangallon*
+- fix(alertes): un relevé relu parce que ses totaux ne tombaient pas juste attend le résumé du matin — *Leonard Mangallon*
+- fix(alertes): un appel refusé à la porte compte pour un problème par sorte, et les valeurs des requêtes en échec sont masquées — *Leonard Mangallon*
+- fix(scale): un paiement SCALE annulé chez Whop n'est plus redemandé pendant trois jours — *Leonard Mangallon*
+- fix(social): le Brain Miner ne demande plus au modèle d'écrire son raisonnement, que Claude refusait — *Leonard Mangallon*
+- fix(social): un retour de LinkedIn rejoué dit qu'il a expiré ou déjà servi, au lieu d'une erreur générique — *Leonard Mangallon*
+- fix(finances): le nettoyage d'un import annulé ne plante plus quand le client a déjà tout supprimé — *Leonard Mangallon*
+- fix(historique des accès): la capture de 6 h ne tombe plus quand deux tâches partent ensemble — *Leonard Mangallon*
+- fix(api): un identifiant mal formé ou un refus d'accès répond 400, 401, 403 ou 404 au lieu d'une erreur 500, et le retour de connexion Composio suit sa redirection relative — *Leonard Mangallon*
+- fix(facturation coachs): les appels de groupe du calendrier ne sont plus importés comme séances, et une séance sans client ne bloque plus un forfait — *Leonard Mangallon*
+- feat(lettre du fondateur): lire une vidéo hébergée directement dans la lettre (#650) — *Quentin H*
+- Merge remote-tracking branch 'origin/main' into feat/lettre-fondateur-video — *Quentin H*
+- feat(lettre du fondateur): servir la vidéo depuis le R2 d'Engram, déjà configuré en production — *Quentin H*
+- feat(lettre du fondateur): lire une vidéo hébergée directement dans la lettre — *Quentin H*
 ### 2026-12-30
+- fix(lettre du fondateur): les paragraphes ne sont plus collés les uns aux autres (#649) — *Quentin H*
+- fix(lettre du fondateur): les paragraphes ne sont plus collés les uns aux autres — *Quentin H*
 - feat(facturation coachs): une session de groupe du relevé ouvre la page de son événement, côté coach et côté finance — *Leonard Mangallon*
 - feat(facturation): l'équipe ajoute une prime ou une régularisation, et l'onglet montre tout ce qui est compté — *Leonard Mangallon*
 - feat(immersions): richer participants table with coach, payments, registration status and contact buttons — *Leonard Mangallon*
