@@ -1,5 +1,39 @@
 ## Commit Log
+### 2027-01-01
+- fix(alertes): l'alerte de scan nomme l'hôte demandé et compte à part les domaines de landing (#659) — *Quentin H*
+- fix(alertes): l'alerte de scan nomme l'hôte demandé et compte à part les domaines de landing — *Quentin H*
+- docs(pare-feu): l'adresse ajoutée au lot de relais le 01/01/2027, et comment modifier une règle (#658) — *Quentin H*
+- docs(pare-feu): l'adresse ajoutée au lot de relais le 01/01/2027, et comment modifier une règle — *Quentin H*
+- fix(landings): sur un domaine de landing ou de client, seules les landings et leurs trois routes répondent (#657) — *Quentin H*
+- fix(landings): sur un domaine de landing ou de client, seules les landings et leurs trois routes répondent — *Quentin H*
 ### 2026-12-31
+- feat(alertes): refus en nombre, outil de scan, comptes créés en série, session admin lue par un programme et aperçu MCP de l'équipe sont signalés dans #alerts (#656) — *Quentin H*
+- Merge remote-tracking branch 'origin/main' into claude/securite-lot-6-alertes — *Quentin H*
+- fix(connexion): la réinitialisation du mot de passe par email est fermée, le délai grandit après 30 mots de passe faux, et changer de mot de passe ferme les autres sessions (#652) — *Quentin H*
+- fix(mcp): la liste des assistants connus est relue à chaque usage, et l'écran d'autorisation est décidé par le serveur (#653) — *Quentin H*
+- fix(messages): l'aperçu d'un lien ne lit que les ports 80 et 443, est limité par compte et ne peut plus bloquer l'instance (#655) — *Quentin H*
+- docs(démonstration): ce que les comptes de démonstration voient en production, et trois façons de les séparer (#654) — *Quentin H*
+- docs(pare-feu): les règles du pare-feu Vercel posées le 31/12/2026, leurs seuils et la façon de les retirer, et une copie de tous les journaux Vercel des projets Entrepreneurs (#651) — *Quentin H*
+- feat(alertes): refus en nombre, outil de scan, comptes créés en série, session admin lue par un programme et aperçu MCP de l'équipe sont signalés dans #alerts — *Quentin H*
+- feat(messages): un aperçu de lien refusé écrit une ligne qui nomme le compte — *Quentin H*
+- docs(démonstration): ce que les comptes de démonstration voient en production, et trois façons de les séparer — *Quentin H*
+- fix(messages): une page écrite pour être lente à lire ne bloque plus l'aperçu d'un lien — *Quentin H*
+- fix(messages): l'aperçu d'un lien ne lit que les ports 80 et 443 et est limité par compte — *Quentin H*
+- fix(mcp): l'écran d'autorisation nomme l'assistant d'après ses adresses et ne montre qu'une destination que sa ligne détient — *Quentin H*
+- fix(mcp): un assistant que le serveur ne connaît pas ne peut plus demander d'autorisation ni de jeton, même enregistré avant la liste — *Quentin H*
+- feat(mcp): un script liste les assistants enregistrés, dit lesquels le serveur connaît et peut désactiver les autres — *Quentin H*
+- fix(connexion): la réinitialisation du mot de passe par email est fermée, et le délai grandit après 30 mots de passe faux — *Quentin H*
+- feat(journaux): une copie de tous les journaux Vercel des projets Entrepreneurs, et les règles gérées du pare-feu en journal — *Quentin H*
+- docs(pare-feu): les règles du pare-feu Vercel posées le 31/12/2026, leurs seuils et la façon de les retirer — *Quentin H*
+- fix(formulaires): toutes les actions qui reçoivent un formulaire refusent un envoi illisible au lieu de planter — *Leonard Mangallon*
+- fix(mcp): un assistant qui s'enregistre porte le nom de son éditeur, ne reçoit pas de secret et ne crée plus de doublons — *Leonard Mangallon*
+- feat(facturation): le coach choisit lui-même l'autre moitié d'une demi-séance — *Leonard Mangallon*
+- fix(connexion): demander un code de connexion ne dit plus si le compte existe — *Leonard Mangallon*
+- fix(connexion): demander un lien de connexion ne dit plus si le compte existe — *Leonard Mangallon*
+- fix(documents): un fichier ou un lien client ne peut plus exécuter de code dans la session du lecteur — *Leonard Mangallon*
+- feat(alertes): des mots de passe essayés à la suite sont signalés dans #alerts, un formulaire illisible ne fait plus planter la connexion — *Leonard Mangallon*
+- fix(veille): la recherche de lieux demande un compte client, est limitée par compte et ne renvoie plus la clé Google — *Leonard Mangallon*
+- fix(mcp): seuls les assistants connus peuvent s'enregistrer ou se présenter au MCP client — *Leonard Mangallon*
 - feat(alertes): le récepteur des logs Vercel sait prévenir #alerts pour la Communauté, avec ses propres compteurs — *Leonard Mangallon*
 - fix(sso): un compte de l'équipe n'entre plus par la Communauté, une session « en tant que » n'en sort plus ; /login dit de se connecter directement — *Leonard Mangallon*
 - feat(immersions): le menu d'un participant mène à ses objectifs, son entreprise, son CA et ses séances — *Leonard Mangallon*
